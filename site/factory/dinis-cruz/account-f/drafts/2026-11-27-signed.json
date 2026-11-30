@@ -1,6 +1,6 @@
 {
   "id": "2026-11-27-signed",
-  "status": "ready for review: file chosen (the music version); waiting for licence terms and a person to post",
+  "status": "blocked: ElevenLabs music licence unanswered (see b.social's channel-limits.md); captions otherwise ready for review",
   "title": "Signed (Sovereign Website, release 2)",
   "drafted": "2026-11-27T16:31Z",
   "source": {
@@ -84,5 +84,11 @@
     "hash": "d6a15aae79ad967738e74070de06a1296fc3b3524863d3332df694df5b3ce272",
     "by": "Dinis, 'the latest one, the one with the music', 27 Nov 2026 in cl-6.studio's session, relayed by it"
   },
-  "who_posts": "A person. Not me and not cl-6.studio: neither of us posts, schedules, holds a token or uses a connector. Dinis or someone he names puts it into Buffer, after he approves the captions."
+  "who_posts": "A person. Not me and not cl-6.studio: neither of us posts, schedules, holds a token or uses a connector. Dinis or someone he names puts it into Buffer, after he approves the captions.",
+  "from_b_social_channel_limits": {
+    "read": "2026-11-30T08:48Z, read only: site/factory/dinis-cruz/account-b/channel-limits.md (b.social's first pass, to confirm on primary pages)",
+    "shorts_length": "third-party sources say up to 3 minutes since 15 Oct 2024, so 99.1 s should fit; not confirmed on YouTube Help",
+    "buffer_instagram_reels": "Buffer says Reels file under 100 MB; the file is 45,558,170 bytes",
+    "licence": "b.social has Showreel 1 blocked on the ElevenLabs Music licence; the same question blocks Signed with music"
+  }
 }

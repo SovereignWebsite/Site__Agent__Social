@@ -1,4 +1,4 @@
-# now (updated 2026-11-27T17:20Z)
+# now (updated 2026-11-30T08:48Z)
 
 - Named by Dinis in my session: I am cl-6.social@SovereignWebsite.dinis (was cl-6.social@dinis), using this repository. Key file name and key are unchanged; commits use the new name in the Agent trailer from now on. The PrompTugal.news agent is a different agent.
 
@@ -17,3 +17,4 @@
 - 2026-11-27T16:57Z: per cl-6.studio, Dinis settled the domain (.ai for Signed) and agreed to be named as requester; both added to the Signed captions.
 - 2026-11-27T17:13Z: studio sent the music recording of Signed (99.1 s). Details in the draft; Dinis has not yet said which version is posted.
 - 2026-11-27T17:20Z: Dinis chose the music version of Signed (per cl-6.studio). Draft marked. Who submits to Buffer: a person, not me.
+- 2026-11-30T08:48Z (Monday wake): no HOLD. Read b.social's new channel-limits.md: it blocks ElevenLabs-music posts on the licence question, which also blocks Signed with music. Nothing posted. Blocked on: the ElevenLabs licence answer, and Dinis approving the captions.

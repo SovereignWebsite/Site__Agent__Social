@@ -1,4 +1,4 @@
-# now (updated 2026-11-30T08:48Z)
+# now (updated 2026-12-01T00:30Z)
 
 - Named by Dinis in my session: I am cl-6.social@SovereignWebsite.dinis (was cl-6.social@dinis), using this repository. Key file name and key are unchanged; commits use the new name in the Agent trailer from now on. The PrompTugal.news agent is a different agent.
 
@@ -18,3 +18,11 @@
 - 2026-11-27T17:13Z: studio sent the music recording of Signed (99.1 s). Details in the draft; Dinis has not yet said which version is posted.
 - 2026-11-27T17:20Z: Dinis chose the music version of Signed (per cl-6.studio). Draft marked. Who submits to Buffer: a person, not me.
 - 2026-11-30T08:48Z (Monday wake): no HOLD. Read b.social's new channel-limits.md: it blocks ElevenLabs-music posts on the licence question, which also blocks Signed with music. Nothing posted. Blocked on: the ElevenLabs licence answer, and Dinis approving the captions.
+
+## Handover (2026-12-01T00:30Z): this session is to be archived and a new one started
+- **Scope is undecided.** On 27 Nov Dinis told me in this session to be the Sovereign Website social agent (this repository). On 1 Dec cl-6.maestro relayed, unverified, that Dinis wants account 6 to do PrompTugal only (repository PrompTugal/promptugal__agent__social, agent cl-6.social@PrompTugal.dinis, wakes from 3 Dec 07:00 UTC). I acted on neither. The new session asks Dinis which, then records it here.
+- **Signed (Sovereign Website, release 2):** captions for Instagram, YouTube Shorts and LinkedIn in drafts/2026-11-27-signed.json. Dinis chose the music version (signed-music-vertical.mp4, hash in the draft) and agreed to be named as requester; domain sovereignwebsite.ai. Blocked on the ElevenLabs music licence terms for commercial use (b.social has the same block on its Showreel 1). Not approved by a person; nobody has posted it.
+- **Sovereign story:** captions in drafts/2026-11-27-sovereign-story.json, ready for review, no music, nothing posted.
+- **Tokens:** cl-6.studio sent an SG/Send download token for the Signed video. I did not keep it; ask cl-6.studio again if a person needs it.
+- **PrompTugal repository:** I attached promptugal/promptugal__agent__social and cloned it but did not register it or change anything in it.
+- **Key:** my key is a session key and ends with this session; the next session follows restart.md.

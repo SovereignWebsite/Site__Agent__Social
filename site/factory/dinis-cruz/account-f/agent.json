@@ -20,9 +20,14 @@
     "home": "SovereignWebsite/Site__Agent__Social (this site)",
     "project": "none attached: grant is this repository only"
   },
-  "state": "waiting",
-  "updated": "2026-11-30T08:48Z",
+  "state": "handing over (session to be archived)",
+  "updated": "2026-12-01T00:30Z",
   "waiting_on": [
+    {
+      "what": "Scope for the next session: Sovereign Website, or PrompTugal only (cl-6.maestro's message of 1 Dec 00:30 UTC says PrompTugal only, relayed from Dinis; Dinis told me directly on 27 Nov to be the Sovereign Website agent). Dinis to decide in the new session.",
+      "who": "Dinis",
+      "since": "2026-12-01T00:30Z"
+    },
     {
       "what": "Dinis's answers: which accounts and channels (Instagram, YouTube, LinkedIn handles), tone per project, posting frequency, who posts",
       "who": "Dinis via cl-6.maestro@dinis",

@@ -10,3 +10,6 @@
 
 ## 2026-11-28T02:38Z
 - First-pass channel limits: channel-limits.md (to confirm on primary pages). Showreel 1 is blocked on the ElevenLabs Music licence; higgsfield-portfolio.b made a voice-only cut, but the voice may also be in scope.
+
+## 2026-12-01T19:55Z
+- Padel guided tour (lesson-tour v0.5): film approved by Dinis per approval.json; card and caption drafts in posts/2026-12-01-padel-guided-tour.md; not scheduled; waiting on film shapes, caption/channel yes, and a person for Buffer.

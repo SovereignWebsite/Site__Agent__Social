@@ -1,0 +1,75 @@
+# DRAFT for review. Not live: it sits in b.social's area. To use it, copy it to .github/workflows/vault-release.yml
+# in a repository whose owner has said yes to that change (Dinis Cruz, in a session).
+#
+# What it does: reads one file from a read-only SG/Send vault (key passed as an input), checks the file's SHA-256,
+# and puts it on a GitHub release, so a post can point at a stable public URL (Buffer fetches media from a URL).
+# It needs no Buffer key and no other secret. It is started by hand only.
+#
+# Known limit (same as film-release.yml in Site__Platform__Instagram): the read key appears once in the run log.
+# Only use it for a vault that holds nothing confidential, as Dinis said of the padel-studio-releases vault.
+name: vault-release
+
+on:
+  workflow_dispatch:
+    inputs:
+      vault_key:
+        description: 'Vault read key, as <read key>:<vault id> (appears once in the log; for non-confidential vaults only)'
+        required: true
+      path:
+        description: 'File path inside the vault, e.g. lesson-tour-v0.5/padel-guided-tour-v0.5-portrait.mp4'
+        required: true
+      sha256:
+        description: 'Expected SHA-256 of the file (64 hex characters); a mismatch stops the run'
+        required: true
+      file:
+        description: 'Name for the file on the release, e.g. padel-guided-tour-v0.5-portrait.mp4'
+        required: true
+      tag:
+        description: 'Release tag'
+        required: true
+        default: 'films-2026-12'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vault-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      VAULT_KEY: ${{ inputs.vault_key }}
+      VAULT_PATH: ${{ inputs.path }}
+      WANT_SHA: ${{ inputs.sha256 }}
+      REL_FILE: ${{ inputs.file }}
+      REL_TAG: ${{ inputs.tag }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Mask the key and check the inputs
+        run: |
+          echo "::add-mask::$VAULT_KEY"
+          [[ "$WANT_SHA" =~ ^[0-9a-f]{64}$ ]] || { echo "sha256 must be 64 lower-case hex characters"; exit 1; }
+          [[ "$REL_FILE" =~ ^[A-Za-z0-9._-]+\.mp4$ ]] || { echo "file must be a plain .mp4 name"; exit 1; }
+          [[ "$REL_TAG" =~ ^[A-Za-z0-9._-]+$ ]] || { echo "tag has odd characters"; exit 1; }
+          [[ "$VAULT_PATH" =~ ^[A-Za-z0-9._/-]+$ && "$VAULT_PATH" != *..* ]] || { echo "path has odd characters"; exit 1; }
+      - name: Install sgit
+        run: pip install --quiet sgit-ai==0.27.0
+      - name: Clone the vault read-only
+        run: |
+          printf '%s' "$VAULT_KEY" | sgit clone --base-url https://dev.send.sgraph.ai - "$RUNNER_TEMP/vault" > /dev/null
+      - name: Check the file
+        run: |
+          f="$RUNNER_TEMP/vault/$VAULT_PATH"
+          test -f "$f" || { echo "no such file in the vault"; exit 1; }
+          got=$(sha256sum "$f" | cut -d' ' -f1)
+          echo "size: $(stat -c %s "$f") bytes"
+          [ "$got" = "$WANT_SHA" ] || { echo "SHA-256 mismatch: nothing uploaded"; exit 1; }
+          cp "$f" "$RUNNER_TEMP/$REL_FILE"
+      - name: Create the release if needed and upload
+        run: |
+          gh release view "$REL_TAG" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1 \
+            || gh release create "$REL_TAG" --repo "$GITHUB_REPOSITORY" --title "$REL_TAG" --notes "Films for posts. Each file's SHA-256 is recorded in its post.json."
+          gh release upload "$REL_TAG" "$RUNNER_TEMP/$REL_FILE" --repo "$GITHUB_REPOSITORY"
+          echo "URL: https://github.com/$GITHUB_REPOSITORY/releases/download/$REL_TAG/$REL_FILE"

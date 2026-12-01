@@ -30,3 +30,6 @@
 
 ## 2026-12-01T20:39Z
 - Channel limits confirmed on primary pages (YouTube, LinkedIn, Buffer, Instagram Reels, Spotify): see channel-limits.md. Still unconfirmed on a platform page: Instagram hashtag limit, Instagram and LinkedIn text limits (our tool enforces 2,200 and 3,000). Holding the padel cards and the two links until account C answers.
+
+## 2026-12-01T20:55Z
+- Applied instagram.c's guide (reference/publishing-with-buffer-from-instagram-c.md): cards rewritten (media_release, per-channel captions, youtube.type, LinkedIn landscape only). Blocker: an MP4 must reach a release; handed-over files are WebM. Waiting on Dinis (a or b) and account C.

@@ -1,35 +1,49 @@
 {
-  "kind": "video",
-  "cover": "first frame of the video (the intro slide); thumbnail_offset_ms 0",
-  "thumbnail_offset_ms": 0,
-  "caption": "A guided tour of padel in six short lessons, under three minutes: the serve, the lob, the bandeja, the glass, the middle, and analysing your own video.\n\nEvery play is drawn as code by the Padel Studio, from behind with a live map from above. Free in your browser, with no cookies and no tracking.\n\nWatch it, then draw your own: https://padel.sport.sovereignweb.site/studio/films/lesson-tour/\n\nVoice made by AI. General coaching knowledge, not a claim about any real player.\n\n#padel #padeltennis #padelcoaching",
-  "source": "Dinis Cruz's approved film lesson-tour v0.5 (digest 8000994fbead1b884483513a484d6e5d128d10290dd987e4da8ea15a45d4349d), approval record Site__Sport__Padel site/studio/films/lesson-tour/v0.5/approval.json; MP4s made by b.padel.studio (session_01Kw9UwBp4tvtXAT7tuVPFTa) from the same film; caption text from b.padel.studio, adapted by b.social.",
-  "audio": {
-    "voice": "ElevenLabs premade voice 'Alice' (stock, not a clone)",
-    "label": "'Voice made by AI' on screen top right for the whole film (checked in 5 sampled frames of the portrait cut by b.social, 1 Dec 2026)",
-    "made_by": "b.padel.studio@SovereignWebsite.dinis"
+  "kind": "reel",
+  "media_release": null,
+  "media_release_note": "TO FILL after film-release.yml has put an MP4 on a release: {url, sha256, bytes}. ig-post accepts only one H.264/AAC .mp4 for a Reel; Dinis's handed-over files are WebM, so an MP4 of the same film is needed (see the open question in posts/2026-12-01-padel-guided-tour.md). Candidates: (a) Dinis's WebM re-encoded to MP4 with both hashes recorded, as for Agile v0.6; (b) b.padel.studio's own MP4 of v0.5, hashes verified by b.social: portrait 261c196a...49f1b51 (12,012,042 bytes), landscape d20a5674...75d6aa6 (13,398,163 bytes). Dinis decides.",
+  "handover_webm": {
+    "portrait": {
+      "file": "lesson-tour-v0.5-portrait.webm",
+      "sha256": "eb97d119b47a40e68d6a9c22032025e88377cb1c81d92a8ba8f450413c16e4eb",
+      "bytes": 51092059
+    },
+    "landscape": {
+      "file": "lesson-tour-v0.5-landscape.webm",
+      "sha256": "0fc4f526510bb130fd1516e98895869da31e4fa95c51ac84405a16550fa5ce13",
+      "bytes": 50220160
+    }
   },
-  "media_location": "Dinis's SG/Send handover. The old handover links were exposed in a public repository's history (9b47095) and must not be reused; Dinis needs to hand the files over again, privately, to instagram.c. No link or key is in this file.",
+  "thumbnail_offset_ms": 600,
+  "presenter": false,
+  "linkedin_footer": false,
+  "must_include": [
+    "voice made by AI"
+  ],
+  "duration_s": 156.2,
+  "film": "padel-studio/lesson-tour",
+  "version": "v0.5",
+  "draft": true,
+  "source": "Dinis Cruz's approved film lesson-tour v0.5 (digest 8000994fbead1b884483513a484d6e5d128d10290dd987e4da8ea15a45d4349d), approval record Site__Sport__Padel site/studio/films/lesson-tour/v0.5/approval.json; caption text from b.padel.studio (session_01Kw9UwBp4tvtXAT7tuVPFTa), adapted by b.social. Voice: ElevenLabs stock voice 'Alice'. 'Voice made by AI' on screen top right for the whole film.",
   "approved": null,
-  "status": "DRAFT for instagram.c via c.maestro. Caption is a draft until Dinis approves it. The 'approved' field is empty; instagram.c records Dinis's own words there. Do not post until Dinis has decided about the exposed links.",
-  "media": [
-    "lesson-tour-v0.5-landscape.webm"
+  "status": "DRAFT card in the format of instagram.c's 'Publishing films to Buffer with GitHub Actions'. 'approved' is for instagram.c to fill with Dinis's own words. Captions are drafts until Dinis approves them. No share code is in this file.",
+  "review_notes": [
+    "Portrait cut: burned-in captions sit in the bottom fifth of the frame, which Instagram and LinkedIn overlays may cover; check each preview.",
+    "'Voice made by AI' label is small, top right; check it is not covered on Reels and Shorts.",
+    "ig-post's disclosure check may be case-sensitive: the caption says 'Voice made by AI.' and must_include says 'voice made by AI'; a dry run will show."
   ],
-  "media_facts": "Dinis's own recording as handed over, 1280x720, 156 s, VP9 + Opus WebM, 50220160 bytes, sha256 0fc4f526510bb130fd1516e98895869da31e4fa95c51ac84405a16550fa5ce13 (computed by b.social after downloading Dinis's SG/Send handover on 1 Dec 2026; the studio should confirm these figures). The posting workflow needs H.264 MP4, so instagram.c re-encodes and records both hashes, as it has before.",
-  "alt": [
-    "A 2 minute 36 second landscape explainer. Animated padel plays on a blue court, drawn from behind with a map from above, with captions, across six lessons: the serve, the lob, the bandeja, defending off the glass, through the middle, and your own video. A label at the top right says Voice made by AI."
-  ],
+  "cut": "horizontal",
+  "captions": {
+    "linkedin": "A guided tour of padel in six short lessons, under three minutes: the serve, the lob, the bandeja, the glass, the middle, and analysing your own video.\n\nEvery play is drawn as code by the Padel Studio, from behind with a live map from above. Free in your browser, with no cookies and no tracking.\n\nWatch it, then draw your own: https://padel.sport.sovereignweb.site/studio/films/lesson-tour/\n\nVoice made by AI. General coaching knowledge, not a claim about any real player.\n\n#padel #padeltennis #padelcoaching",
+    "youtube": "A guided tour of padel in six short lessons, under three minutes: the serve, the lob, the bandeja, the glass, the middle, and analysing your own video.\n\nEvery play is drawn as code by the Padel Studio, from behind with a live map from above. Free in your browser, with no cookies and no tracking.\n\nWatch it, then draw your own: https://padel.sport.sovereignweb.site/studio/films/lesson-tour/\n\nVoice made by AI. General coaching knowledge, not a claim about any real player.\n\n#padel #padeltennis #padelcoaching"
+  },
+  "youtube": {
+    "title": "A guided tour of padel in six short lessons (Padel Studio)",
+    "type": "regularVideo"
+  },
   "channels": [
     "linkedin",
     "youtube",
     "youtube@d8924f"
-  ],
-  "youtube": {
-    "title": "A guided tour of padel in six short lessons (Padel Studio)"
-  },
-  "fallback_media": "b.padel.studio's own re-recorded MP4s of the same film in vault s3vj1crc (sha256 verified by b.social): NOT the files Dinis handed over; use only if Dinis says so.",
-  "review_notes": [
-    "Burned-in captions sit in the bottom fifth of the frame in the portrait cut (seen at 0.5 to 100 s): Instagram and LinkedIn overlays may cover them (the 28 Nov 'How we refresh a session' problem); a person checks each preview.",
-    "'Voice made by AI' label is small, top right; check it is not covered on Reels and Shorts."
   ]
 }

@@ -22,7 +22,7 @@
     "project": "SovereignWebsite/Site__Platform__Instagram (Instagram specialist's site, read only for now)"
   },
   "state": "working",
-  "updated": "2026-12-01T20:39Z",
+  "updated": "2026-12-01T20:55Z",
   "waiting_on": [
     {
       "what": "Dinis's answers: channels beyond Instagram and LinkedIn, posting frequency, approval day, who clicks into Buffer",
@@ -45,8 +45,8 @@
       "since": "2026-11-28T02:38Z"
     },
     {
-      "what": "Padel cards (portrait and landscape) routed to instagram.c; fresh private handover of Dinis's files; Dinis's decision on the exposed links, and his yes in instagram.c's session",
-      "who": "b.maestro / c.maestro; Dinis",
+      "what": "Padel cards ready as drafts in instagram.c's format. Blocker: an MP4 (not WebM) must reach a release via SG/Send and film-release.yml; Dinis chooses re-encode of his WebM or b.padel.studio's MP4; then captions and his yes in instagram.c's session",
+      "who": "Dinis; account C via b.maestro/c.maestro",
       "since": "2026-12-01T20:08Z"
     }
   ],

@@ -22,7 +22,7 @@
     "project": "SovereignWebsite/Site__Platform__Instagram (Instagram specialist's site, read only for now)"
   },
   "state": "working",
-  "updated": "2026-12-01T20:08Z",
+  "updated": "2026-12-01T20:39Z",
   "waiting_on": [
     {
       "what": "Dinis's answers: channels beyond Instagram and LinkedIn, posting frequency, approval day, who clicks into Buffer",
@@ -42,11 +42,6 @@
     {
       "what": "Showreel 1 blocked on ElevenLabs Music licence; Dinis to decide how counsel is routed (b.maestro asked)",
       "who": "Dinis via b.maestro",
-      "since": "2026-11-28T02:38Z"
-    },
-    {
-      "what": "Confirm channel-limit figures on primary pages (channel-limits.md)",
-      "who": "b.social",
       "since": "2026-11-28T02:38Z"
     },
     {

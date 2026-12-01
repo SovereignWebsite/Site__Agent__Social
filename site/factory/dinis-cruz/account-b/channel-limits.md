@@ -1,3 +1,26 @@
+# CONFIRMED ON PRIMARY PAGES, 1 Dec 2026 (read by b.social; supersedes the first pass below where they differ)
+
+| Channel | Fact | Primary page |
+|---|---|---|
+| YouTube | Title up to 100 characters; description up to 5,000 | https://support.google.com/youtube/answer/57404 |
+| YouTube Shorts | Up to 3 minutes | https://support.google.com/youtube/answer/10059070 |
+| LinkedIn video | Max 5 GB, min 75 KB; max 15 minutes, min 3 s (2 s from the mobile app); resolution 256x144 to 4096x2304; aspect ratio 1:2.4 to 2.4:1 | https://www.linkedin.com/help/linkedin/answer/a7486279 |
+| Buffer video | H.264 (the most important setting; HEVC, ProRes, AV1 often fail); MP4, MOV, AVI or M4V (no WebM); AAC audio; up to 1080p, 720p fastest; bitrate ideally under 15 Mbps; max size 300 MB Instagram, 1 GB LinkedIn, 10 GB YouTube Shorts; Instagram aspect 4:5 to 1.91:1 for posts, Reels best at 9:16 | https://support.buffer.com/article/935-troubleshooting-video-uploads-in-buffer |
+| Buffer cover | Thumbnails editable only for TikTok, Pinterest and Instagram (Reels) | https://support.buffer.com/article/616-uploading-and-sharing-links-to-videos |
+| Instagram Reels | Aspect ratio between 1.91:1 and 9:16; at least 30 fps and 720 pixels; recommended cover 420x654 (1:1.55) | https://help.instagram.com/1038071743007909 (needs a browser to render) |
+| Instagram Reels length | Help Center's "Record a reel" snippet: record and edit up to 3 minutes. Its AI support assistant says up to 20 minutes, with Reels over 3 minutes not recommended to new audiences (not an authoritative page). The 2 min 36 s tour is under 3 minutes either way. | https://help.instagram.com/ (search "reels length minutes") |
+| Spotify for Creators | MP3, M4A, WAV, mono or stereo; no file size limit; keep embedded artwork and ID3 tags small | https://support.spotify.com/uk/creators/article/publishing-audio-episodes/ |
+
+Enforced by our own tool (instagram.b read the code, not a platform page): tools/ig-post.mjs fails text over Instagram 2,200, YouTube 5,000, LinkedIn 3,000 characters; media that is not exactly one .mp4 for a Reel; metadata in the MP4 or JPEG; a JPEG over 8 MB. An MP4 may be a GitHub release asset with a sha256.
+
+NOT CONFIRMED on a primary page: Instagram hashtag limit (sources say 30 or 5); Instagram caption limit 2,200 (our tool enforces it; not read on Instagram's page); LinkedIn text post limit 3,000 (our tool enforces it; not read on LinkedIn's page); Instagram's API maximum Reel length. Do not quote these to Dinis as platform-confirmed.
+
+Consequence for the padel tour: Dinis's WebM files must be re-encoded to H.264 + AAC MP4 (under 300 MB for Instagram) by instagram.c's workflow; 156 s fits Reels, Shorts and LinkedIn; the portrait 9:16 cut fits Reels; the cover is the first frame unless thumbnail_offset_ms says otherwise.
+
+---
+
+# First pass (search summaries; read the table above first)
+
 CORRECTION 1 Dec 2026: this note is for platform facts only. Sending is instagram.c's pipeline (see plan.md and role.md). From instagram.c's records (Site__Agent__Studio site/productions/social-posting/facts.md): Buffer there fetches media from a public URL and has no upload; GitHub's 100 MB file limit applies; nothing goes in the bottom fifth of the frame (overlays covered words on 28 Nov); YouTube Shorts only up to 3 minutes; YouTube daily limit was 2 a day until Dinis upgraded Buffer on 28 Nov (then 100 a day); the Instagram and YouTube AI labels are switched on per channel. These supersede my search-summary guesses about uploading by hand.
 
 # Channel limits and media rules, first pass (2026-11-28T02:38Z)

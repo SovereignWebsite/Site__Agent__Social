@@ -13,3 +13,6 @@
 
 ## 2026-12-01T19:55Z
 - Padel guided tour (lesson-tour v0.5): film approved by Dinis per approval.json; card and caption drafts in posts/2026-12-01-padel-guided-tour.md; not scheduled; waiting on film shapes, caption/channel yes, and a person for Buffer.
+
+## 2026-12-01T20:00Z
+- Adopted instagram.b's card convention (Site__Platform__Instagram site/posts/README.md, post.json). Wrote sgsend-download.md. Padel film shapes checked: cobalt-elite-5817 is portrait 720x1280, oak-lemon-6454 is landscape 1280x720; both WebM VP9/Opus, so MP4 conversion is needed (b.padel.studio doing it).

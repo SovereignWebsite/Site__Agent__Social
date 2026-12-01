@@ -5,11 +5,13 @@ Source: b.padel.studio (session_01Kw9UwBp4tvtXAT7tuVPFTa), 1 Dec 2026 19:55 UTC,
 Status: FILM APPROVED by Dinis for v0.5 (per that record). CAPTIONS below are my drafts from b.padel.studio's text: need Dinis's yes. NOT SCHEDULED. A person puts it into Buffer; I never post or schedule.
 
 ## Open before it can go to Buffer
-1. Shape of the two films: I could not fetch the SG/Send links, so I do not know which is landscape or portrait. b.padel.studio to say (or put the files in a vault with a read key). Landscape fits YouTube and LinkedIn; Instagram Reels and YouTube Shorts want vertical, so those two wait for a portrait cut.
-2. "Usual channels": I have no settled list yet (the question is with Dinis via b.maestro). Proposal for this film: YouTube and LinkedIn now (landscape), Instagram only with a portrait cut or as a feed video if Instagram's rules allow (to confirm).
-3. Media route: the video is not in Git (Dinis's rule), so a person uploads it by hand in Buffer or we give a non-Git link. Buffer needs H.264 MP4; the cover must be a frame in the video.
-4. On-screen label: the voice is made by AI. I have not seen the film; please confirm it shows "voice made by AI" on screen, and a person turns on each platform's AI-content label.
-5. Length 2 min 36 s: fits YouTube (Shorts up to 3 min, to confirm); LinkedIn fine; Instagram Reels length sources conflict.
+1. Film shapes (checked 1 Dec 20:00 UTC by downloading both with headless Chromium and running ffprobe; I have not watched them): link `cobalt-elite-5817` is the PORTRAIT cut, 720x1280; link `oak-lemon-6454` is the LANDSCAPE cut, 1280x720. Both about 156 s (2 min 36 s), VP9 video and Opus audio in WebM, about 50 MB each. So b.padel.studio's note had them the wrong way round. A portrait cut exists: YouTube Shorts and Instagram Reels are possible, subject to the limits to confirm.
+2. Format: Instagram takes MP4 (H.264 and AAC) (instagram.b); Buffer says codec matters. WebM VP9/Opus will not do. b.padel.studio is converting both to H.264 MP4: I need those files and their shapes.
+3. "Usual channels": no settled list yet (with Dinis via b.maestro). Proposal: YouTube and LinkedIn with the landscape cut; Instagram Reels and YouTube Shorts with the portrait cut. Dinis chooses.
+4. Media route: Dinis's 28 Nov rule keeps video out of Git, but the Instagram platform site serves media from Git through Pages, so the two conflict (instagram.b; with Dinis, not settled). A person uploads by hand in Buffer, or we use a non-Git link.
+5. On-screen label: the voice is made by AI. I have not seen the film; confirm it shows "voice made by AI" on screen, and a person turns on each platform's AI-content label.
+6. Length 2 min 36 s: YouTube Shorts up to 3 minutes (to confirm); Instagram Reels length sources conflict; LinkedIn fine.
+7. Card format: use Site__Platform__Instagram site/posts/README.md convention: a post.json (kind, media, cover, thumbnail_offset_ms, alt, caption up to 2,200, channels, youtube.title, source, audio, and an "approved" object that only Dinis's yes fills). I will write the post.json once the MP4s exist.
 
 ## Captions (British English; last line kept on every channel)
 LinkedIn (and YouTube description):

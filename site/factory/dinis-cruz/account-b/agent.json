@@ -19,11 +19,11 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Social (this site)",
-    "project": "SovereignWebsite/Site__Platform__Instagram (Instagram specialist's site, read only for now)",
+    "project": "SovereignWebsite/Site__Platform__Instagram (dev): b.social has push; key published at 615ab2a",
     "platform": "SovereignWebsite/Site__Platform__Buffer (b.social is its keeper, per Dinis's word and b.maestro, 1 Dec 2026; key published at d1bdb1d; workflows wait on Dinis's yes in this session)"
   },
   "state": "working",
-  "updated": "2026-12-01T21:13Z",
+  "updated": "2026-12-01T22:02Z",
   "waiting_on": [
     {
       "what": "Dinis's answers: channels beyond Instagram and LinkedIn, posting frequency, approval day, who clicks into Buffer",
@@ -46,9 +46,9 @@
       "since": "2026-11-28T02:38Z"
     },
     {
-      "what": "Padel cards ready as drafts in instagram.c's format. Blocker: an MP4 (not WebM) must reach a release via SG/Send and film-release.yml; Dinis chooses re-encode of his WebM or b.padel.studio's MP4; then captions and his yes in instagram.c's session",
-      "who": "Dinis; account C via b.maestro/c.maestro",
-      "since": "2026-12-01T20:08Z"
+      "what": "Two fresh SG/Send shares of the padel MP4s, sealed to my key, so film-release.yml can run; then drafts in Buffer and Dinis's yes",
+      "who": "b.padel.studio; Dinis",
+      "since": "2026-12-01T22:02Z"
     }
   ],
   "sources": [
@@ -59,7 +59,7 @@
     }
   ],
   "pipeline": {
-    "sender": "instagram.c@SovereignWebsite.dinis (account C), via c.maestro",
+    "sender": "b.social (account B) sends, from 1 Dec 2026, at Dinis's word relayed by conductor.b; instagram.c (account C) is not operational",
     "repo": "SovereignWebsite/Site__Platform__Instagram (dev)",
     "rules": "site/policy/abp.json posting_rules",
     "card_format": "site/posts/README.md",

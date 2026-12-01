@@ -40,3 +40,6 @@
 
 ## 2026-12-01T21:14Z
 - LESSON: my commit trailers must be ONE contiguous block (Agent, Claude-Session, then any Co-Authored-By, no blank line between). I had a blank line before Co-Authored-By, so the signer check saw no Agent: trailer and refused every push (Signers and Pages failed on 4ddbdc4 and all later commits in Site__Agent__Social, and on d1bdb1d in Site__Platform__Buffer). tools/check.sh does not run the signer check: after every push I must read the GitHub runs (gh api repos/<owner>/<repo>/actions/runs?head_sha=<sha>) and fix a failure before saying it is done.
+
+## 2026-12-01T22:02Z
+- Dinis (via conductor.b, 21:56 UTC 1 Dec, verbatim: "account c is currently not operational, so we send it from here"): account B sends. Using the existing route in Site__Platform__Instagram as is. Done: key published there (615ab2a; Signers and Pages succeeded). Next: two fresh SG/Send shares sealed to my key from b.padel.studio, then film-release.yml, then two post folders (draft true, approved scope draft), dry run, drafts in Buffer, Dinis reviews, his yes with his words and time before publishing. Not yet verified: that my token can start workflow runs.

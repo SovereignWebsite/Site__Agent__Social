@@ -1,6 +1,6 @@
 {
   "kind": "video",
-  "cover": "first frame of the video (the intro slide 'A guided tour of padel')",
+  "cover": "first frame of the video (the intro slide); thumbnail_offset_ms 0",
   "thumbnail_offset_ms": 0,
   "caption": "A guided tour of padel in six short lessons, under three minutes: the serve, the lob, the bandeja, the glass, the middle, and analysing your own video.\n\nEvery play is drawn as code by the Padel Studio, from behind with a live map from above. Free in your browser, with no cookies and no tracking.\n\nWatch it, then draw your own: https://padel.sport.sovereignweb.site/studio/films/lesson-tour/\n\nVoice made by AI. General coaching knowledge, not a claim about any real player.\n\n#padel #padeltennis #padelcoaching",
   "source": "Dinis Cruz's approved film lesson-tour v0.5 (digest 8000994fbead1b884483513a484d6e5d128d10290dd987e4da8ea15a45d4349d), approval record Site__Sport__Padel site/studio/films/lesson-tour/v0.5/approval.json; MP4s made by b.padel.studio (session_01Kw9UwBp4tvtXAT7tuVPFTa) from the same film; caption text from b.padel.studio, adapted by b.social.",
@@ -9,21 +9,27 @@
     "label": "'Voice made by AI' on screen top right for the whole film (checked in 5 sampled frames of the portrait cut by b.social, 1 Dec 2026)",
     "made_by": "b.padel.studio@SovereignWebsite.dinis"
   },
-  "media_location": "vault s3vj1crc (dev.send.sgraph.ai), folder lesson-tour-v0.5/. Not in Git, per Dinis's 28 Nov rule. Read key held privately.",
+  "media_location": "Dinis's SG/Send handover. The old handover links were exposed in a public repository's history (9b47095) and must not be reused; Dinis needs to hand the files over again, privately, to instagram.c. No link or key is in this file.",
   "approved": null,
-  "status": "DRAFT. Film approved by Dinis (approval.json); caption, channels and the Buffer route are not yet approved. Not scheduled. A person puts it into Buffer.",
+  "status": "DRAFT for instagram.c via c.maestro. Caption is a draft until Dinis approves it. The 'approved' field is empty; instagram.c records Dinis's own words there. Do not post until Dinis has decided about the exposed links.",
   "media": [
-    "padel-guided-tour-v0.5-landscape.mp4"
+    "lesson-tour-v0.5-landscape.webm"
   ],
-  "media_facts": "1280x720, 156.1 s, H.264 + AAC, faststart, 13,398,163 bytes, sha256 d20a5674e2acddd5fc6ca6086abc4287b5eb45a979b2eaac1b9d8fb8875d6aa6 (verified by b.social)",
+  "media_facts": "Dinis's own recording as handed over, 1280x720, 156 s, VP9 + Opus WebM, 50220160 bytes, sha256 0fc4f526510bb130fd1516e98895869da31e4fa95c51ac84405a16550fa5ce13 (computed by b.social after downloading Dinis's SG/Send handover on 1 Dec 2026; the studio should confirm these figures). The posting workflow needs H.264 MP4, so instagram.c re-encodes and records both hashes, as it has before.",
   "alt": [
     "A 2 minute 36 second landscape explainer. Animated padel plays on a blue court, drawn from behind with a map from above, with captions, across six lessons: the serve, the lob, the bandeja, defending off the glass, through the middle, and your own video. A label at the top right says Voice made by AI."
   ],
   "channels": [
+    "linkedin",
     "youtube",
-    "linkedin"
+    "youtube@d8924f"
   ],
   "youtube": {
     "title": "A guided tour of padel in six short lessons (Padel Studio)"
-  }
+  },
+  "fallback_media": "b.padel.studio's own re-recorded MP4s of the same film in vault s3vj1crc (sha256 verified by b.social): NOT the files Dinis handed over; use only if Dinis says so.",
+  "review_notes": [
+    "Burned-in captions sit in the bottom fifth of the frame in the portrait cut (seen at 0.5 to 100 s): Instagram and LinkedIn overlays may cover them (the 28 Nov 'How we refresh a session' problem); a person checks each preview.",
+    "'Voice made by AI' label is small, top right; check it is not covered on Reels and Shorts."
+  ]
 }

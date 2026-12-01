@@ -1,3 +1,5 @@
+CORRECTION 1 Dec 2026: this note is for platform facts only. Sending is instagram.c's pipeline (see plan.md and role.md). From instagram.c's records (Site__Agent__Studio site/productions/social-posting/facts.md): Buffer there fetches media from a public URL and has no upload; GitHub's 100 MB file limit applies; nothing goes in the bottom fifth of the frame (overlays covered words on 28 Nov); YouTube Shorts only up to 3 minutes; YouTube daily limit was 2 a day until Dinis upgraded Buffer on 28 Nov (then 100 a day); the Instagram and YouTube AI labels are switched on per channel. These supersede my search-summary guesses about uploading by hand.
+
 # Channel limits and media rules, first pass (2026-11-28T02:38Z)
 
 Status: FIRST PASS from web search summaries on 28 Nov 2026. I have not yet opened each primary page. Treat every figure as "to confirm" before it goes into a post card. Where sources disagree I say so and give no single number.

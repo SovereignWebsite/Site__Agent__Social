@@ -22,3 +22,6 @@
 - MP4s from b.padel.studio received via vault, checksums verified, label seen in 5 frames; draft post.json files written (posts/2026-12-01__padel-guided-tour/). Waiting on Dinis: captions, channels, Buffer route, and a person to put it in Buffer.
 
 - b.padel.studio checked the end card (frames at 151, 153, 155.5 s): readable; my 150 s frame was inside a 0.4 s fade (their check, not mine). Portrait label is small at the top edge: a person checks each platform preview; a label-lower, larger version would be v0.6 and needs Dinis's yes (his approval names v0.5 files).
+
+## 2026-12-01T20:08Z
+- CORRECTION from b.maestro: sending is instagram.c's Buffer pipeline (account C), not a person by hand and not instagram.b. role.md, plan.md, agent.json and channel-limits.md corrected. Padel cards are now one folder per post (portrait: instagram, linkedin, youtube, youtube@d8924f; landscape: linkedin, youtube, youtube@d8924f) using Dinis's exact WebM files by sha256; c.maestro routes them. Post nothing until Dinis decides about the exposed link keys.

@@ -2,7 +2,7 @@
   "agent": "b.social@SovereignWebsite.dinis",
   "account": "account-b",
   "owner": "dinis-cruz",
-  "role": "The social media agent on account B: plans and coordinates posts across Instagram, LinkedIn and other channels from material made by studio.b, b.suno and the site keepers, checks each against b.security's presenter conditions, and prepares an approval pack for Dinis. A person approves and puts approved posts into Buffer, which schedules and releases. Never posts, schedules or uses a connector.",
+  "role": "The social media agent on account B: plans and coordinates posts across Instagram, LinkedIn and other channels from material made by studio.b, b.suno and the site keepers, checks each against b.security's presenter conditions, and prepares an approval pack for Dinis. Dinis approves in instagram.c's session; instagram.c (account C) makes Buffer drafts and publishes with its own workflow, since account B has no Buffer key. Never posts, schedules or uses a connector.",
   "session": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
   "started": "2026-11-26T15:40Z",
   "started_by": {
@@ -22,7 +22,7 @@
     "project": "SovereignWebsite/Site__Platform__Instagram (Instagram specialist's site, read only for now)"
   },
   "state": "working",
-  "updated": "2026-12-01T20:05Z",
+  "updated": "2026-12-01T20:08Z",
   "waiting_on": [
     {
       "what": "Dinis's answers: channels beyond Instagram and LinkedIn, posting frequency, approval day, who clicks into Buffer",
@@ -50,9 +50,9 @@
       "since": "2026-11-28T02:38Z"
     },
     {
-      "what": "Padel guided tour: Dinis's yes on captions, channels and the Buffer route; a person to put it in Buffer (MP4s verified, draft post.json written)",
-      "who": "Dinis",
-      "since": "2026-12-01T19:55Z"
+      "what": "Padel cards (portrait and landscape) routed to instagram.c; fresh private handover of Dinis's files; Dinis's decision on the exposed links, and his yes in instagram.c's session",
+      "who": "b.maestro / c.maestro; Dinis",
+      "since": "2026-12-01T20:08Z"
     }
   ],
   "sources": [
@@ -61,5 +61,13 @@
       "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/guidance/2026-11-26-social-podcast-selfpub-verbatim.md",
       "what": "Dinis's words in maestro.b's session, 26 Nov 2026 (the social media agent, Buffer and LinkedIn platform sites, songs podcast, self-publishing site)"
     }
-  ]
+  ],
+  "pipeline": {
+    "sender": "instagram.c@SovereignWebsite.dinis (account C), via c.maestro",
+    "repo": "SovereignWebsite/Site__Platform__Instagram (dev)",
+    "rules": "site/policy/abp.json posting_rules",
+    "card_format": "site/posts/README.md",
+    "guide": "SovereignWebsite/Site__Agent__Studio site/productions/social-posting/facts.md",
+    "corrected_by": "b.maestro, 1 Dec 2026"
+  }
 }

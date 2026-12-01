@@ -33,3 +33,5 @@
 
 ## 2026-12-01T20:55Z
 - Applied instagram.c's guide (reference/publishing-with-buffer-from-instagram-c.md): cards rewritten (media_release, per-channel captions, youtube.type, LinkedIn landscape only). Blocker: an MP4 must reach a release; handed-over files are WebM. Waiting on Dinis (a or b) and account C.
+
+- 2026-12-01T21:01Z: Dinis chose option (b): b.padel.studio's MP4s are the media. Cards updated with sha256 and bytes. Next: SG/Send shares of the MP4s for film-release.yml, code given privately to instagram.c.

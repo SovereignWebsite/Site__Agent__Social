@@ -1,7 +1,12 @@
 {
   "kind": "reel",
-  "media_release": null,
-  "media_release_note": "TO FILL after film-release.yml has put an MP4 on a release: {url, sha256, bytes}. ig-post accepts only one H.264/AAC .mp4 for a Reel; Dinis's handed-over files are WebM, so an MP4 of the same film is needed (see the open question in posts/2026-12-01-padel-guided-tour.md). Candidates: (a) Dinis's WebM re-encoded to MP4 with both hashes recorded, as for Agile v0.6; (b) b.padel.studio's own MP4 of v0.5, hashes verified by b.social: portrait 261c196a...49f1b51 (12,012,042 bytes), landscape d20a5674...75d6aa6 (13,398,163 bytes). Dinis decides.",
+  "media_release": {
+    "url": null,
+    "sha256": "d20a5674e2acddd5fc6ca6086abc4287b5eb45a979b2eaac1b9d8fb8875d6aa6",
+    "bytes": 13398163,
+    "file": "padel-guided-tour-v0.5-landscape.mp4"
+  },
+  "media_release_note": "DECIDED 1 Dec 2026 by Dinis in b.social's session: use b.padel.studio's own MP4 of v0.5 (already made; hashes verified by b.social from vault s3vj1crc; H.264 + AAC, faststart, label on screen). 'url' is null until film-release.yml has put this MP4 on a release; that needs an SG/Send share of this MP4 (code given privately to instagram.c, never written in a repository). The WebM hand-over files are kept as 'handover_webm' for reference only.",
   "handover_webm": {
     "portrait": {
       "file": "lesson-tour-v0.5-portrait.webm",
@@ -20,7 +25,7 @@
   "must_include": [
     "voice made by AI"
   ],
-  "duration_s": 156.2,
+  "duration_s": 156.13,
   "film": "padel-studio/lesson-tour",
   "version": "v0.5",
   "draft": true,

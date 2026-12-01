@@ -38,3 +38,5 @@ Film v0.5: approved (record above). Captions: approve / change / drop. Channels:
 - Watch on review: the label is small and at the very top edge, where platform interface icons on Reels and Shorts may cover it. A person should check it in each platform's preview before it goes live. If it is covered, ask b.padel.studio for a version with the label lower and larger.
 - The end card ("Your turn" and the studio address) was mid-fade in my 150 s frame; a person should confirm the address is readable at the end.
 - Draft cards in the Instagram post.json shape: posts/2026-12-01__padel-guided-tour/post-landscape.json (YouTube, LinkedIn) and post-portrait.json (Instagram, YouTube Shorts). "approved" is empty until Dinis says yes.
+
+Update 20:10 UTC: b.padel.studio checked the end card at 151, 153 and 155.5 s: readable (my 150 s frame was inside a 0.4 s fade; their check, not mine). If a platform preview covers the label, a v0.6 portrait with the label larger and lower is possible, but needs Dinis's yes because his approval names the v0.5 files.

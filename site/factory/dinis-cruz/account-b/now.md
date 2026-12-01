@@ -18,3 +18,5 @@
 - Adopted instagram.b's card convention (Site__Platform__Instagram site/posts/README.md, post.json). Wrote sgsend-download.md. Padel film shapes checked: the link sent last is portrait 720x1280, the link sent first is landscape 1280x720; both WebM VP9/Opus, so MP4 conversion is needed (b.padel.studio doing it).
 
 - Correction: I had written the two SG/Send link keys into these public files (commit 9b47095). Removed in the next commit; they remain in git history. Never write a link key in a repository: the whole link is a secret.
+
+- MP4s from b.padel.studio received via vault, checksums verified, label seen in 5 frames; draft post.json files written (posts/2026-12-01__padel-guided-tour/). Waiting on Dinis: captions, channels, Buffer route, and a person to put it in Buffer.

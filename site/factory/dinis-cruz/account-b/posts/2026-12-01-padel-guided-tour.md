@@ -31,3 +31,10 @@ Instagram (if used): same text, shorter first lines so the opening shows before 
 
 ## Approval pack line for Dinis
 Film v0.5: approved (record above). Captions: approve / change / drop. Channels: YouTube and LinkedIn now, Instagram when a portrait cut exists.
+
+## Update 1 Dec 20:10 UTC: MP4s received and checked
+- b.padel.studio's vault s3vj1crc (dev.send.sgraph.ai), folder lesson-tour-v0.5/: I cloned it read-only with my own key and the sha256 of both MP4s match their message; ffprobe confirms H.264 and AAC, 1280x720 and 720x1280, 156 s.
+- I looked at five frames of the portrait cut: "Voice made by AI" shows top right in all five; the intro slide is frame one (usable as the cover).
+- Watch on review: the label is small and at the very top edge, where platform interface icons on Reels and Shorts may cover it. A person should check it in each platform's preview before it goes live. If it is covered, ask b.padel.studio for a version with the label lower and larger.
+- The end card ("Your turn" and the studio address) was mid-fade in my 150 s frame; a person should confirm the address is readable at the end.
+- Draft cards in the Instagram post.json shape: posts/2026-12-01__padel-guided-tour/post-landscape.json (YouTube, LinkedIn) and post-portrait.json (Instagram, YouTube Shorts). "approved" is empty until Dinis says yes.

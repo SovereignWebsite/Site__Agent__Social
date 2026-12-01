@@ -1,0 +1,30 @@
+{
+  "kind": "video",
+  "cover": "first frame of the video (the intro slide 'A guided tour of padel')",
+  "thumbnail_offset_ms": 0,
+  "caption": "A guided tour of padel in six short lessons, under three minutes: the serve, the lob, the bandeja, the glass, the middle, and analysing your own video.\n\nEvery play is drawn as code by the Padel Studio, from behind with a live map from above. Free in your browser, with no cookies and no tracking.\n\nWatch it, then draw your own: https://padel.sport.sovereignweb.site/studio/films/lesson-tour/\n\nVoice made by AI. General coaching knowledge, not a claim about any real player.\n\n#padel #padeltennis #padelcoaching",
+  "source": "Dinis Cruz's approved film lesson-tour v0.5 (digest 8000994fbead1b884483513a484d6e5d128d10290dd987e4da8ea15a45d4349d), approval record Site__Sport__Padel site/studio/films/lesson-tour/v0.5/approval.json; MP4s made by b.padel.studio (session_01Kw9UwBp4tvtXAT7tuVPFTa) from the same film; caption text from b.padel.studio, adapted by b.social.",
+  "audio": {
+    "voice": "ElevenLabs premade voice 'Alice' (stock, not a clone)",
+    "label": "'Voice made by AI' on screen top right for the whole film (checked in 5 sampled frames of the portrait cut by b.social, 1 Dec 2026)",
+    "made_by": "b.padel.studio@SovereignWebsite.dinis"
+  },
+  "media_location": "vault s3vj1crc (dev.send.sgraph.ai), folder lesson-tour-v0.5/. Not in Git, per Dinis's 28 Nov rule. Read key held privately.",
+  "approved": null,
+  "status": "DRAFT. Film approved by Dinis (approval.json); caption, channels and the Buffer route are not yet approved. Not scheduled. A person puts it into Buffer.",
+  "media": [
+    "padel-guided-tour-v0.5-portrait.mp4"
+  ],
+  "media_facts": "720x1280, 156.2 s, H.264 + AAC, faststart, 12,012,042 bytes, sha256 261c196aaf4c5d652e48c8f6cdb13ec857d3318f3dab9a93ab2a002ab49f1b51 (verified by b.social)",
+  "alt": [
+    "A 2 minute 36 second vertical explainer. Animated padel plays on a blue court, drawn from behind with a map from above, with captions, across six lessons: the serve, the lob, the bandeja, defending off the glass, through the middle, and your own video. A label at the top right says Voice made by AI."
+  ],
+  "channels": [
+    "instagram",
+    "youtube-shorts"
+  ],
+  "youtube": {
+    "title": "A guided tour of padel in six short lessons (Padel Studio)"
+  },
+  "limits_to_confirm": "Instagram Reels and YouTube Shorts length limits (2 min 36 s; sources conflict); hashtags kept to three."
+}

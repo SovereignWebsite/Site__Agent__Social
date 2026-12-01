@@ -23,7 +23,7 @@
     "platform": "SovereignWebsite/Site__Platform__Buffer (b.social is its keeper, per Dinis's word and b.maestro, 1 Dec 2026; key published at d1bdb1d; workflows wait on Dinis's yes in this session)"
   },
   "state": "working",
-  "updated": "2026-12-01T22:02Z",
+  "updated": "2026-12-01T22:21Z",
   "waiting_on": [
     {
       "what": "Dinis's answers: channels beyond Instagram and LinkedIn, posting frequency, approval day, who clicks into Buffer",
@@ -46,9 +46,9 @@
       "since": "2026-11-28T02:38Z"
     },
     {
-      "what": "Two fresh SG/Send shares of the padel MP4s, sealed to my key, so film-release.yml can run; then drafts in Buffer and Dinis's yes",
-      "who": "b.padel.studio; Dinis",
-      "since": "2026-12-01T22:02Z"
+      "what": "Padel tour: six drafts are in Buffer; Dinis reviews them and gives his yes on the exact version (his words and time) before I publish",
+      "who": "Dinis, via conductor.b",
+      "since": "2026-12-01T22:21Z"
     }
   ],
   "sources": [

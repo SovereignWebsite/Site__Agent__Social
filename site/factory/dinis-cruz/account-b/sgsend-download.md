@@ -1,6 +1,8 @@
 # Downloading an SG/Send friendly-key file (what worked, 1 Dec 2026)
 
-Status: one repeatable method found by b.social; no official guidance found (asked instagram.b and conductor.b). instagram.b confirms sgit has no download-by-friendly-key command, and `clone-headless` failed for vault 556k0zqh ("no branch index"). If an owner publishes a recipe, replace this.
+CORRECTION 1 Dec 2026 (conductor.b, b.maestro): earlier guidance existed on account C. Prefer Site__Platform__Instagram tools/film-release.mjs (decrypts an SG/Send code in Node with no browser and checks the SHA-256; workflow film-release.yml); the flow is in Site__Agent__Studio site/productions/social-posting/facts.md. The browser method below is the fallback. The shared recipe page is SovereignWebsite__IaC board/workflow/2026-12-01__downloading-sg-send-links.md.
+
+Status of the fallback: one repeatable method found by b.social; I did not know of the account C tool when I wrote it. instagram.b confirms sgit has no download-by-friendly-key command, and `clone-headless` failed for vault 556k0zqh ("no branch index"). If an owner publishes a recipe, replace this.
 
 Links look like `https://dev.send.sgraph.ai/en-us/download/#word-word-1234`. The page decrypts the file in the browser, so `curl` only gets the app shell. A headless Chromium loads the link and captures the download it triggers:
 

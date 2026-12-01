@@ -25,3 +25,5 @@
 
 ## 2026-12-01T20:08Z
 - CORRECTION from b.maestro: sending is instagram.c's Buffer pipeline (account C), not a person by hand and not instagram.b. role.md, plan.md, agent.json and channel-limits.md corrected. Padel cards are now one folder per post (portrait: instagram, linkedin, youtube, youtube@d8924f; landscape: linkedin, youtube, youtube@d8924f) using Dinis's exact WebM files by sha256; c.maestro routes them. Post nothing until Dinis decides about the exposed link keys.
+
+- conductor.b confirmed the SG/Send route exists on account C (film-release.mjs); my Chromium recipe is now marked as the fallback. Open: who sends for account B (Dinis decides).

@@ -19,10 +19,11 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Social (this site)",
-    "project": "SovereignWebsite/Site__Platform__Instagram (Instagram specialist's site, read only for now)"
+    "project": "SovereignWebsite/Site__Platform__Instagram (Instagram specialist's site, read only for now)",
+    "platform": "SovereignWebsite/Site__Platform__Buffer (b.social is its keeper, per Dinis's word and b.maestro, 1 Dec 2026; key published at d1bdb1d; workflows wait on Dinis's yes in this session)"
   },
   "state": "working",
-  "updated": "2026-12-01T20:55Z",
+  "updated": "2026-12-01T21:13Z",
   "waiting_on": [
     {
       "what": "Dinis's answers: channels beyond Instagram and LinkedIn, posting frequency, approval day, who clicks into Buffer",

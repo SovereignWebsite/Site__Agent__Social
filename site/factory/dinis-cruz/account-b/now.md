@@ -37,3 +37,6 @@
 - 2026-12-01T21:01Z: Dinis chose option (b): b.padel.studio's MP4s are the media. Cards updated with sha256 and bytes. Next: SG/Send shares of the MP4s for film-release.yml, code given privately to instagram.c.
 
 - 2026-12-01T21:13Z: Keeper of Site__Platform__Buffer. Attached with push; first commit d1bdb1d adds only site/keys/b.social.json (signed). Plan: reuse instagram.c's workflows and guide and link back; vault-release.yml draft in actions/; nothing under .github/ until Dinis says yes here.
+
+## 2026-12-01T21:14Z
+- LESSON: my commit trailers must be ONE contiguous block (Agent, Claude-Session, then any Co-Authored-By, no blank line between). I had a blank line before Co-Authored-By, so the signer check saw no Agent: trailer and refused every push (Signers and Pages failed on 4ddbdc4 and all later commits in Site__Agent__Social, and on d1bdb1d in Site__Platform__Buffer). tools/check.sh does not run the signer check: after every push I must read the GitHub runs (gh api repos/<owner>/<repo>/actions/runs?head_sha=<sha>) and fix a failure before saying it is done.

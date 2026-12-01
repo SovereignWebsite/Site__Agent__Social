@@ -15,4 +15,6 @@
 - Padel guided tour (lesson-tour v0.5): film approved by Dinis per approval.json; card and caption drafts in posts/2026-12-01-padel-guided-tour.md; not scheduled; waiting on film shapes, caption/channel yes, and a person for Buffer.
 
 ## 2026-12-01T20:00Z
-- Adopted instagram.b's card convention (Site__Platform__Instagram site/posts/README.md, post.json). Wrote sgsend-download.md. Padel film shapes checked: cobalt-elite-5817 is portrait 720x1280, oak-lemon-6454 is landscape 1280x720; both WebM VP9/Opus, so MP4 conversion is needed (b.padel.studio doing it).
+- Adopted instagram.b's card convention (Site__Platform__Instagram site/posts/README.md, post.json). Wrote sgsend-download.md. Padel film shapes checked: the link sent last is portrait 720x1280, the link sent first is landscape 1280x720; both WebM VP9/Opus, so MP4 conversion is needed (b.padel.studio doing it).
+
+- Correction: I had written the two SG/Send link keys into these public files (commit 9b47095). Removed in the next commit; they remain in git history. Never write a link key in a repository: the whole link is a secret.

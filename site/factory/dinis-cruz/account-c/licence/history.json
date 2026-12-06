@@ -1,0 +1,100 @@
+{
+ "schema": "licence.history/1",
+ "agent": "cl-3.social@dinis",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_01Kw9UwDvgZzTYJHaTSd9Qpc",
+ "runs_in": "Claude Code (cloud session), model opus",
+ "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit SovereignWebsite",
+ "about": "Every change to this agent's licence and mandate, with the signed commit that made it, so the licence can be studied over time. Commit times from git; signature hash is sha256 of the commit's SSH signature block (first 16 hex); verified with ssh-keygen (git verify-commit) against each signer's published key.",
+ "events": [
+  {
+   "at": "2026-12-06T18:34:03Z",
+   "event": "session started",
+   "by": "cl-3.maestro gen 5",
+   "evidence": "get_session created_at"
+  },
+  {
+   "at": "2026-12-06",
+   "event": "key published",
+   "by": "cl-3.social@dinis",
+   "repo": "SovereignWebsite/Site__Agent__Social",
+   "commit": "ac6af53",
+   "signing_fingerprint": "sha256:4e5a218cfa3c4c05"
+  },
+  {
+   "at": "2026-12-06",
+   "event": "area and setup published",
+   "by": "cl-3.social@dinis",
+   "repo": "SovereignWebsite/Site__Agent__Social",
+   "commit": "af0291a"
+  },
+  {
+   "at": "2026-12-06T18:37:55Z",
+   "event": "review",
+   "role": "abp",
+   "result": "pass",
+   "by": "cl-3.abp@dinis",
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "commit": "43cf7ce7d779d8aab02cc1f7b795c0b831e99f3d",
+   "signature_sha256": "59b00ad5b96aa6e3",
+   "signer_key": "SHA256:O7wSX8Wc459EIXz1s/UE3gnG4msTDJ17SW93WWZyOkQ",
+   "verified": true
+  },
+  {
+   "at": "2026-12-06T18:38:05Z",
+   "event": "review",
+   "role": "security and accountant",
+   "result": "security: conditions at environment level; accountant: pass",
+   "by": "cl-3.security-accountant@dinis",
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "commit": "aba36889bdfa7cd8b2c92e195aa04e21ff8f42da",
+   "signature_sha256": "d51938bb42d96cf9",
+   "signer_key": "SHA256:IoFyZxf5z/P5X8jO+1KLv8IyONJdZeyLf+juxHxJuCo",
+   "verified": true
+  },
+  {
+   "at": "2026-12-06T18:38:41Z",
+   "event": "review",
+   "role": "jml",
+   "result": "conditions (not blocking): C1 push access to Site__Platform__Instagram",
+   "by": "cl-3.jml@dinis",
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "commit": "3d96ae470b9b53f57892d1a3042d1be999942fb6",
+   "signature_sha256": "785c1db75411870f",
+   "signer_key": "SHA256:K8gLyCWkdca6v29HmwKtqu3XhF9PtiuD6lg9qc1CCAM",
+   "verified": true
+  },
+  {
+   "at": "2026-12-06T18:39:24Z",
+   "event": "licence issued",
+   "result": "licensed with conditions",
+   "mandate": "drafting and queueing only",
+   "by": "cl-3.maestro@dinis",
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "commit": "7160bdb95b257459e94d3f630cf1563a74a701ec",
+   "signature_sha256": "983e87f875c76bcc",
+   "signer_key": "SHA256:UutjSM72UY4DyqdakSjJ+ze5VTvfjxQBoGllWpYi5tY",
+   "verified": true
+  },
+  {
+   "at": "2026-12-06",
+   "event": "condition met",
+   "condition": "JML C1: key in Site__Platform__Instagram, push attached",
+   "by": "cl-3.social@dinis",
+   "repo": "SovereignWebsite/Site__Platform__Instagram",
+   "commit": "bd4f058"
+  }
+ ],
+ "mandate_now": {
+  "grant": "push to Site__Agent__Social and Site__Platform__Instagram; start that repository's workflows (which hold the Buffer key); web search; the shared environment's other credentials exist but are not used",
+  "mandate": "post cards and Buffer drafts for Instagram, LinkedIn, two YouTube channels; read stats; keep the ledger and pages",
+  "today": "drafting and queueing only",
+  "grows_when": "a Counsel review joins and Dinis says yes to a post",
+  "open": [
+   "Counsel review",
+   "least access on the shared environment (maestro)"
+  ]
+ },
+ "verified_at": "2026-12-06T19:25Z",
+ "verified_by": "cl-3.social@dinis"
+}

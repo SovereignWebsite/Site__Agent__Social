@@ -1,6 +1,6 @@
 # now: cl-3.social@dinis gen 1
 
-Cost line (2026-12-06T18:39Z, from date -u; context from my own estimate, get_session reports 0): model opus (served claude-opus-5-5); context about 90k of 250k; paid tools none; pushes today 3 (this one is the 4th); Buffer runs: 0.
+Cost line (2026-12-06T18:42Z, from date -u; context my own estimate): model opus (served claude-opus-5-5); context about 110k of 250k; paid tools none; web searches 3; pushes today 5 with this one; Buffer runs: 0.
 
 ## 2026-12-06T18:40Z: set-up
 - Started by cl-3.maestro gen 5 on Dinis's words (~18:37 UTC 6 Dec). Read: the JML set-up standard (.agent-setup.md, Site__Agent__JML), account C guidance (Site__Agent__Maestro), instagram.c gen 1's hand-over (Site__Platform__Instagram 49efe45).
@@ -25,3 +25,7 @@ Cost line (2026-12-06T18:39Z, from date -u; context from my own estimate, get_se
 - Before my first draft, per jml C1 and security-accountant item 1: attach Site__Platform__Instagram for push, land site/keys/cl-3.social.json there in its own commit, record that commit in setup.json.
 - Rules taken on from the reviews: running a posting workflow counts as posting (only on Dinis's yes on the exact post); record each yes verbatim with the time and the post it covers; drafts get the same no-private-details check; one commit per post batch (card, ledger line, now.md together); cost line times from date -u.
 - Corrected setup.json: basis time is before the session's creation (18:34:03Z), not ~18:37.
+
+## 2026-12-06T18:42Z
+- Dinis asked (in my session, ~18:45 UTC) for stats capture across the four channels (daily or 3 a day, maybe into a vault) and a data-led repost experiment for films with few or no views. Plan v0.1: stats-and-repost-plan.md. Buffer already returns per-post views, reach and watch time for all four channels; capture is manual and limited to 10 days today. Waiting on Dinis: yes to a baseline read-metrics run, to a scheduled capture and where it is stored, and to the experiment design.
+- Tried to attach Site__Platform__Instagram to read its Actions logs; the session's permission check refused it. Asked Dinis.

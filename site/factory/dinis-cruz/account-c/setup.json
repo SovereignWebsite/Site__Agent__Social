@@ -5,8 +5,9 @@
   "generation": 1,
   "account": "account-c (cl-3)",
   "parent": {
-    "agent": "cl-3.maestro (gen 5)",
-    "session": "https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK"
+    "agent": "conductor.c",
+    "session": "https://claude.ai/code/session_01Kw9UwD3L8zyf39bRYUrKqc",
+    "note": "started by cl-3.maestro gen 5 (session_01Kw9UwBagytrbQ7memd2piK, get_session parent_session_id); parenthood passed to conductor.c on Dinis's word, 6 Dec 2026 ~18:36 UTC (cl-3.maestro's message)"
   },
   "started_at": "2026-12-06T18:34Z",
   "basis": {
@@ -60,15 +61,17 @@
     "mark": 250000,
     "recycle_by": 300000,
     "handover_file": "restart.md",
-    "successor_started_by": "cl-3.maestro"
+    "successor_started_by": "conductor.c"
   },
   "licence": {
     "file": "",
     "commit": ""
   },
-  "updated_at": "2026-12-06T18:40Z",
+  "updated_at": "2026-12-06T18:50Z",
   "credentials_used": {
-    "used": ["GitHub (session)"],
+    "used": [
+      "GitHub (session)"
+    ],
     "not_used": "no other credential; the Buffer key lives only in Site__Platform__Instagram's GitHub secrets and is never read or held by me"
   },
   "role_file": "role.md next to this file: Do, Never, Wrong session (naming owners)"

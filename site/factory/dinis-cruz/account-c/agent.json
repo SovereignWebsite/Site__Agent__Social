@@ -20,10 +20,28 @@
   },
   "setup": "setup.json",
   "state": "setting up (🟣): no License to Operate yet",
-  "updated": "2026-12-06T18:40Z",
+  "updated": "2026-12-06T18:50Z",
   "waiting_on": [
-    {"what": "License to Operate: reviews by cl-3.jml, cl-3.abp and cl-3.security-accountant, then cl-3.maestro signs", "who": "cl-3.maestro and the reviewers", "since": "2026-12-06T18:40Z"},
-    {"what": "Account C's posting ledger handed back from b.social", "who": "b.social, via cl-3.maestro", "since": "2026-12-06T18:40Z"},
-    {"what": "Push access to Site__Platform__Instagram and my key published there, before any card or workflow run", "who": "me, after the licence", "since": "2026-12-06T18:40Z"}
-  ]
+    {
+      "what": "License to Operate: reviews by cl-3.jml, cl-3.abp and cl-3.security-accountant, then cl-3.maestro signs",
+      "who": "cl-3.maestro and the reviewers",
+      "since": "2026-12-06T18:40Z"
+    },
+    {
+      "what": "Account C's posting ledger handed back from b.social",
+      "who": "b.social, via cl-3.maestro",
+      "since": "2026-12-06T18:40Z"
+    },
+    {
+      "what": "Push access to Site__Platform__Instagram and my key published there, before any card or workflow run",
+      "who": "me, after the licence",
+      "since": "2026-12-06T18:40Z"
+    },
+    {
+      "what": "Where the SG/Send to Buffer case-study page lives (this site, the Buffer platform site, or the SG/Send site)",
+      "who": "Dinis, in this session",
+      "since": "2026-12-06T18:50Z"
+    }
+  ],
+  "parent": "conductor.c (session_01Kw9UwD3L8zyf39bRYUrKqc), from 6 Dec ~18:36 UTC"
 }

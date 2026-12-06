@@ -20,11 +20,11 @@
   },
   "setup": "setup.json",
   "state": "setting up (🟣): no License to Operate yet",
-  "updated": "2026-12-06T18:50Z",
+  "updated": "2026-12-06T18:39Z",
   "waiting_on": [
     {
-      "what": "License to Operate: reviews by cl-3.jml, cl-3.abp and cl-3.security-accountant, then cl-3.maestro signs",
-      "who": "cl-3.maestro and the reviewers",
+      "what": "License to Operate: all three reviews are in (abp pass, security-accountant pass, jml conditions); cl-3.maestro to sign",
+      "who": "cl-3.maestro",
       "since": "2026-12-06T18:40Z"
     },
     {

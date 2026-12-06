@@ -9,11 +9,11 @@
     "session": "https://claude.ai/code/session_01Kw9UwD3L8zyf39bRYUrKqc",
     "note": "started by cl-3.maestro gen 5 (session_01Kw9UwBagytrbQ7memd2piK, get_session parent_session_id); parenthood passed to conductor.c on Dinis's word, 6 Dec 2026 ~18:36 UTC (cl-3.maestro's message)"
   },
-  "started_at": "2026-12-06T18:34Z",
+  "started_at": "2026-12-06T18:34Z (session created 18:34:03Z, get_session)",
   "basis": {
     "words": "can you create that CL3 social, which is the one that should be pushing to what's it called? You should be pushing to buffer.",
     "where": "cl-3.maestro gen 5's session (https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK)",
-    "when": "2026-12-06 ~18:37 UTC"
+    "when": "2026-12-06, before 18:34 UTC (the start prompt says ~18:37, but this session was created at 18:34:03Z by get_session, so the words came first)"
   },
   "start_prompt": "the first turn of this session, written by cl-3.maestro gen 5",
   "lane": "Account C's social agent: prepares post cards and Buffer drafts for account C's channels through the existing Site__Platform__Instagram workflows, keeps account C's posting ledger, and publishes only on Dinis's yes on the exact post, typed in this session.",
@@ -67,12 +67,32 @@
     "file": "",
     "commit": ""
   },
-  "updated_at": "2026-12-06T18:50Z",
+  "updated_at": "2026-12-06T18:39Z",
   "credentials_used": {
     "used": [
       "GitHub (session)"
     ],
     "not_used": "no other credential; the Buffer key lives only in Site__Platform__Instagram's GitHub secrets and is never read or held by me"
   },
-  "role_file": "role.md next to this file: Do, Never, Wrong session (naming owners)"
+  "role_file": "role.md next to this file: Do, Never, Wrong session (naming owners)",
+  "licence_reviews": [
+    {
+      "reviewer": "cl-3.abp",
+      "result": "pass",
+      "file": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.social/abp.json",
+      "commit": "43cf7ce"
+    },
+    {
+      "reviewer": "cl-3.security-accountant",
+      "result": "accountant pass; security open only at the environment level",
+      "file": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.social/",
+      "commit": "aba3688"
+    },
+    {
+      "reviewer": "cl-3.jml",
+      "result": "conditions (not blocking): C1 land my key in Site__Platform__Instagram in its own commit, attach for push and record the commit here, before my first draft",
+      "file": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.social/jml.json",
+      "commit": "3d96ae4"
+    }
+  ]
 }

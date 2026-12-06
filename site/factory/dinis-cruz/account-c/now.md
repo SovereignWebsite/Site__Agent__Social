@@ -1,6 +1,6 @@
 # now: cl-3.social@dinis gen 1
 
-Cost line (2026-12-06T18:50Z): model opus (served claude-opus-5-5); context about 80k of 250k; paid tools none; pushes today 2; Buffer runs 0.
+Cost line (2026-12-06T18:39Z, from date -u; context from my own estimate, get_session reports 0): model opus (served claude-opus-5-5); context about 90k of 250k; paid tools none; pushes today 3 (this one is the 4th); Buffer runs: 0.
 
 ## 2026-12-06T18:40Z: set-up
 - Started by cl-3.maestro gen 5 on Dinis's words (~18:37 UTC 6 Dec). Read: the JML set-up standard (.agent-setup.md, Site__Agent__JML), account C guidance (Site__Agent__Maestro), instagram.c gen 1's hand-over (Site__Platform__Instagram 49efe45).
@@ -19,3 +19,9 @@ Cost line (2026-12-06T18:50Z): model opus (served claude-opus-5-5); context abou
 - Dinis in this session (~18:45 UTC, speech to text, excerpt): "do we have a web page that describes how that publishing works and how we do it using sgsend to create a file that can be downloaded by Buffer, which is actually a great case study for our new send.skit API." Answer given: I hold no Buffer key (it stays in Site__Platform__Instagram's GitHub secrets, used only by its workflows); I understand the flow; the only write-up is docs/publishing-with-buffer.md there, and no public page tells the SG/Send to release to Buffer story. Offered to write that case-study page; waiting on Dinis for where it lives. cl-3.maestro captured the guidance.
 - Ledger hand-back: cl-3.maestro has asked b.maestro (Site__Agent__Maestro account-c/outbox/2026-12-06__to-b-maestro__account-c-is-back.md, 652b3c0).
 - Reviewers told (cl-3.jml, cl-3.abp, cl-3.security-accountant). Signers and Pages green on af0291a.
+
+## 2026-12-06T18:39Z
+- Licence reviews in: cl-3.abp pass (43cf7ce); cl-3.security-accountant: accountant pass, security open only at the environment level (aba3688); cl-3.jml conditions, not blocking (3d96ae4). Waiting on cl-3.maestro to sign.
+- Before my first draft, per jml C1 and security-accountant item 1: attach Site__Platform__Instagram for push, land site/keys/cl-3.social.json there in its own commit, record that commit in setup.json.
+- Rules taken on from the reviews: running a posting workflow counts as posting (only on Dinis's yes on the exact post); record each yes verbatim with the time and the post it covers; drafts get the same no-private-details check; one commit per post batch (card, ledger line, now.md together); cost line times from date -u.
+- Corrected setup.json: basis time is before the session's creation (18:34:03Z), not ~18:37.

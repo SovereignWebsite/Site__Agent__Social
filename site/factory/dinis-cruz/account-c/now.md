@@ -1,6 +1,6 @@
 # now: cl-3.social@dinis gen 1
 
-Cost line (2026-12-06T19:32Z, from date -u; context my own estimate): model opus (served claude-opus-5-5); context about 220k of 250k; paid tools none; web searches 3; pushes today: Site__Agent__Social 9, Site__Platform__Instagram 6; Buffer runs: 4 (read-metrics 1, dry run 1, drafts 1; plus 1 dry run counted in drafts).
+Cost line (2026-12-06T19:33Z, from date -u; context my own estimate): model opus (served claude-opus-5-5); context about 225k of 250k; paid tools none; web searches 3; pushes today: Site__Agent__Social 10, Site__Platform__Instagram 6; Buffer runs: 3 (read-metrics 1, dry run 1, drafts 1).
 
 ## 2026-12-06T18:40Z: set-up
 - Started by cl-3.maestro gen 5 on Dinis's words (~18:37 UTC 6 Dec). Read: the JML set-up standard (.agent-setup.md, Site__Agent__JML), account C guidance (Site__Agent__Maestro), instagram.c gen 1's hand-over (Site__Platform__Instagram 49efe45).
@@ -41,3 +41,6 @@ Cost line (2026-12-06T19:32Z, from date -u; context my own estimate): model opus
 - License to Operate carousel (7 stills): Site__Platform__Instagram site/posts/2026-12-06__licence-to-operate; dry run 47691857246 passed; drafts run 47691940952: Instagram 6b15b81953f3e69d92e518ac, LinkedIn 6b15b81a0b3f568c37d4da6b (d6e17f1). YouTube takes video only through our tool. Waiting: Dinis's yes on the exact drafts; Counsel review asked of cl-3.maestro (licence condition 1).
 - Open for Dinis: scheduled capture (the .github rule wants the keeper's session); YouTube API key; analytics agent name; the 9 reposts and their deletions (by a person in the app: Buffer cannot delete a published post); SG/Send links in the media index (that repository's rules forbid share codes).
 - Context near 220k: ♻️ hand-over due at 250k.
+
+## 2026-12-06T19:33Z
+- Maestro is now gen 6 (session_01Kw9UwDSmHWzv1gbh47MUDR); gen 5 archived and forwarded my Counsel request. Drafts stay unposted until gen 6 or Dinis settles the Counsel condition. Hand-over notes written in restart.md.

@@ -29,9 +29,9 @@
       "repo": "SovereignWebsite/Site__Platform__Instagram",
       "branch": "dev",
       "role": "the Buffer pipeline (instagram-post.yml, film-release.yml, read-metrics.yml), post cards in site/posts/, the ledger site/data/ledger.json",
-      "access": "read",
+      "access": "push",
       "push_needed": true,
-      "checked": "cloned read-only 2026-12-06T18:35Z at 49efe45; not yet attached for push, no key published there"
+      "checked": "attached for push on Dinis's word, 6 Dec; key bd4f058; pushes 480fc26, 74ea5e8, 05aeaac, d320bf5, d6e17f1 (Signers and Pages green)"
     },
     {
       "repo": "SovereignWebsite/Site__Platform__Buffer",
@@ -69,7 +69,7 @@
     "result": "licensed with conditions: drafting and queueing only",
     "conditions": "no post until a Counsel review has joined the round and Dinis says yes on the exact post; attach Site__Platform__Instagram for push only now (JML C1); keep setup.json and cost line current"
   },
-  "updated_at": "2026-12-06T18:44Z",
+  "updated_at": "2026-12-06T19:32Z",
   "credentials_used": {
     "used": [
       "GitHub (session)"

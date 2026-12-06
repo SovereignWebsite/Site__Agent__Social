@@ -20,7 +20,7 @@
   },
   "setup": "setup.json",
   "state": "licensed (🟢 🪪), drafting and queueing only: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/7160bdb/site/factory/dinis-cruz/account-c/licence/cl-3.social/license.json",
-  "updated": "2026-12-06T18:44Z",
+  "updated": "2026-12-06T19:32Z",
   "waiting_on": [
     {
       "what": "Account C's posting ledger handed back from b.social",
@@ -33,24 +33,19 @@
       "since": "2026-12-06T18:40Z"
     },
     {
-      "what": "Where the SG/Send to Buffer case-study page lives (this site, the Buffer platform site, or the SG/Send site)",
-      "who": "Dinis, in this session",
-      "since": "2026-12-06T18:50Z"
-    },
-    {
       "what": "Counsel review to join my licence round before any post",
       "who": "cl-3.maestro",
       "since": "2026-12-06T18:44Z"
     },
     {
-      "what": "Attach Site__Platform__Instagram for push: the session's permission check refused add_repo; Dinis to allow it",
-      "who": "Dinis",
-      "since": "2026-12-06T18:44Z"
+      "what": "Yes on the exact License to Operate drafts in Buffer (Instagram 6b15b81953f3e69d92e518ac, LinkedIn 6b15b81a0b3f568c37d4da6b)",
+      "who": "Dinis, in this session",
+      "since": "2026-12-06T19:32Z"
     },
     {
-      "what": "Stats plan decisions: baseline read-metrics run, scheduled capture (a schedule only Dinis may set himself, as his exception to real-time mode), storage, YouTube API key, repost approvals",
+      "what": "Scheduled capture workflow under .github (keeper-session rule), YouTube API key, analytics agent, the 9-repost batch and deletions on 7 Dec, SG/Send links in the media index",
       "who": "Dinis",
-      "since": "2026-12-06T18:44Z"
+      "since": "2026-12-06T19:32Z"
     }
   ],
   "parent": "conductor.c (session_01Kw9UwD3L8zyf39bRYUrKqc), from 6 Dec ~18:36 UTC"

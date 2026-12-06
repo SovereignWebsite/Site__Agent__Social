@@ -1,6 +1,6 @@
 # now: cl-3.social@dinis gen 1
 
-Cost line (2026-12-06T18:44Z, from date -u; context my own estimate): model opus (served claude-opus-5-5); context about 120k of 250k; paid tools none; web searches 3; pushes today 6 with this one; Buffer runs: 0.
+Cost line (2026-12-06T19:32Z, from date -u; context my own estimate): model opus (served claude-opus-5-5); context about 220k of 250k; paid tools none; web searches 3; pushes today: Site__Agent__Social 9, Site__Platform__Instagram 6; Buffer runs: 4 (read-metrics 1, dry run 1, drafts 1; plus 1 dry run counted in drafts).
 
 ## 2026-12-06T18:40Z: set-up
 - Started by cl-3.maestro gen 5 on Dinis's words (~18:37 UTC 6 Dec). Read: the JML set-up standard (.agent-setup.md, Site__Agent__JML), account C guidance (Site__Agent__Maestro), instagram.c gen 1's hand-over (Site__Platform__Instagram 49efe45).
@@ -33,3 +33,11 @@ Cost line (2026-12-06T18:44Z, from date -u; context my own estimate): model opus
 ## 2026-12-06T18:44Z
 - Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/7160bdb/site/factory/dinis-cruz/account-c/licence/cl-3.social/license.json (issued by cl-3.maestro 18:39Z; drafting and queueing only). Conditions: no post until a Counsel review joins my round and Dinis says yes on the exact post; attach Site__Platform__Instagram for push now; keep setup.json and cost line current. Title 🟢 🪪.
 - conductor.c: a daily or thrice-daily capture is a scheduled task, which real-time mode (4 Dec) allows only if Dinis sets it himself; plan updated to say so.
+
+## 2026-12-06T19:32Z
+- Dinis's words in this session (~19:05 to 19:25 UTC) are the basis for all of this. Attached Site__Platform__Instagram for push; key bd4f058.
+- Stats: read-metrics reads every post, paced (480fc26). Baseline read 19:13Z (run 47690071692): 51 posts, 144 sends, 0 errors. Ledger rebuilt; first snapshot site/data/snapshots/2026-12-06T1913Z.json (74ea5e8).
+- Pages: strategy/ (v0.3: baseline, findings, capture plan, analytics agent, 9-repost batch for 9 to 11 Dec) and licence/ (certificate, start-up sequence, signature hashes verified with git verify-commit, mandate and grant, CC BY 4.0), licence/history.json.
+- License to Operate carousel (7 stills): Site__Platform__Instagram site/posts/2026-12-06__licence-to-operate; dry run 47691857246 passed; drafts run 47691940952: Instagram 6b15b81953f3e69d92e518ac, LinkedIn 6b15b81a0b3f568c37d4da6b (d6e17f1). YouTube takes video only through our tool. Waiting: Dinis's yes on the exact drafts; Counsel review asked of cl-3.maestro (licence condition 1).
+- Open for Dinis: scheduled capture (the .github rule wants the keeper's session); YouTube API key; analytics agent name; the 9 reposts and their deletions (by a person in the app: Buffer cannot delete a published post); SG/Send links in the media index (that repository's rules forbid share codes).
+- Context near 220k: ♻️ hand-over due at 250k.

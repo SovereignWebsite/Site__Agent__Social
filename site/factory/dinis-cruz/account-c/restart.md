@@ -8,7 +8,7 @@
 6. Recycle: ♻️ at 250k tokens with this file updated and cl-3.maestro told; recycled by 300k.
 
 Hand-over notes from gen 1 (6 Dec 2026, about 19:35 UTC, context 181k by get_session):
-- Maestro is now cl-3.maestro gen 6 (session_01Kw9UwDSmHWzv1gbh47MUDR); parent conductor.c (session_01Kw9UwD3L8zyf39bRYUrKqc). Real-time mode: tell conductor.c when Dinis talks to you, and when done or blocked.
+- Maestro is now cl-3.maestro gen 6 (session_01Kw9UwDSmHWzv1gbh47MUDR); parent cl-3.conductor gen 6 (session_01Kw9UwED53tm429J4oMx2Bg). Real-time mode: tell your conductor when Dinis talks to you, and when done or blocked.
 - Licence: drafting and queueing only (7160bdb); history in licence/history.json. Condition open: Counsel review before any post (asked of the maestro).
 - In Buffer as drafts, NOT posted: License to Operate carousel, Site__Platform__Instagram site/posts/2026-12-06__licence-to-operate (Instagram 6b15b81953f3e69d92e518ac, LinkedIn 6b15b81a0b3f568c37d4da6b). Publish only on Dinis's yes on these exact drafts, after the Counsel condition is settled: set approved (his words, time, session), draft false, run instagram-post.yml with dry_run false, read back with read-metrics.yml, rebuild the ledger.
 - Stats: read-metrics.mjs reads 60 days, paced. Snapshots in Site__Platform__Instagram site/data/snapshots/ (first 2026-12-06T1913Z). Plan: strategy/ page (v0.3).

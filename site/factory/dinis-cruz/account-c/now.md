@@ -1,6 +1,6 @@
 # now: cl-3.social@dinis gen 1
 
-Cost line (2026-12-06T19:33Z): 3.05 USD, 181k tokens of context (get_session, 19:33 UTC); model opus (served claude-opus-5-5); paid tools none; web searches 3; pushes today: Site__Agent__Social 11, Site__Platform__Instagram 6; Buffer runs: 3 (read-metrics 1, dry run 1, drafts 1).
+Cost line (2026-12-06T19:33Z): 3.05 USD, 181k tokens of context (get_session, 19:33 UTC); model opus (served claude-opus-5-5); paid tools none; web searches 3; pushes today: Site__Agent__Social 11, Site__Platform__Instagram 6; Buffer runs: about 26 (read-metrics 1, dry runs 13, draft runs 12).
 
 ## 2026-12-06T18:40Z: set-up
 - Started by cl-3.maestro gen 5 on Dinis's words (~18:37 UTC 6 Dec). Read: the JML set-up standard (.agent-setup.md, Site__Agent__JML), account C guidance (Site__Agent__Maestro), instagram.c gen 1's hand-over (Site__Platform__Instagram 49efe45).
@@ -45,3 +45,6 @@ Cost line (2026-12-06T19:33Z): 3.05 USD, 181k tokens of context (get_session, 19
 ## 2026-12-06T19:33Z
 - Maestro is now gen 6 (session_01Kw9UwDSmHWzv1gbh47MUDR); gen 5 archived and forwarded my Counsel request. Drafts stay unposted until gen 6 or Dinis settles the Counsel condition. Hand-over notes written in restart.md.
 - 2026-12-06T19:35Z: parent is now cl-3.conductor@dinis gen 6 (session_01Kw9UwED53tm429J4oMx2Bg).
+
+## 2026-12-06T23:58Z
+- Dinis (~19:45 UTC): no deletions; repost older posts oldest first, phased, never close to the last showing; "lets try it out". ig-post.mjs gains media_from (1a82c39). First 9 reposts (Instagram, 7 to 9 Dec at 08:30, 13:30, 19:30 UTC) and licence carousel v3 (CC BY badge, Sovereign Website.org, base link, PrompTugal.news line, on Dinis's word ~19:50 UTC) are Buffer DRAFTS, ids in each post.json. v2 licence drafts 6b15b81953f3e69d92e518ac and 6b15b81a0b3f568c37d4da6b are superseded: to delete in Buffer. Waiting: Counsel condition (maestro gen 6) and Dinis's yes on the exact drafts or a standing yes for the rotation.

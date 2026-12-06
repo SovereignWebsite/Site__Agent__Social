@@ -1,6 +1,6 @@
 # now: cl-3.social@dinis gen 1
 
-Cost line (2026-12-06T18:42Z, from date -u; context my own estimate): model opus (served claude-opus-5-5); context about 110k of 250k; paid tools none; web searches 3; pushes today 5 with this one; Buffer runs: 0.
+Cost line (2026-12-06T18:44Z, from date -u; context my own estimate): model opus (served claude-opus-5-5); context about 120k of 250k; paid tools none; web searches 3; pushes today 6 with this one; Buffer runs: 0.
 
 ## 2026-12-06T18:40Z: set-up
 - Started by cl-3.maestro gen 5 on Dinis's words (~18:37 UTC 6 Dec). Read: the JML set-up standard (.agent-setup.md, Site__Agent__JML), account C guidance (Site__Agent__Maestro), instagram.c gen 1's hand-over (Site__Platform__Instagram 49efe45).
@@ -29,3 +29,7 @@ Cost line (2026-12-06T18:42Z, from date -u; context my own estimate): model opus
 ## 2026-12-06T18:42Z
 - Dinis asked (in my session, ~18:45 UTC) for stats capture across the four channels (daily or 3 a day, maybe into a vault) and a data-led repost experiment for films with few or no views. Plan v0.1: stats-and-repost-plan.md. Buffer already returns per-post views, reach and watch time for all four channels; capture is manual and limited to 10 days today. Waiting on Dinis: yes to a baseline read-metrics run, to a scheduled capture and where it is stored, and to the experiment design.
 - Tried to attach Site__Platform__Instagram to read its Actions logs; the session's permission check refused it. Asked Dinis.
+
+## 2026-12-06T18:44Z
+- Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/7160bdb/site/factory/dinis-cruz/account-c/licence/cl-3.social/license.json (issued by cl-3.maestro 18:39Z; drafting and queueing only). Conditions: no post until a Counsel review joins my round and Dinis says yes on the exact post; attach Site__Platform__Instagram for push now; keep setup.json and cost line current. Title 🟢 🪪.
+- conductor.c: a daily or thrice-daily capture is a scheduled task, which real-time mode (4 Dec) allows only if Dinis sets it himself; plan updated to say so.

@@ -19,14 +19,9 @@
     "landed": "ac6af53"
   },
   "setup": "setup.json",
-  "state": "setting up (🟣): no License to Operate yet",
-  "updated": "2026-12-06T18:39Z",
+  "state": "licensed (🟢 🪪), drafting and queueing only: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/7160bdb/site/factory/dinis-cruz/account-c/licence/cl-3.social/license.json",
+  "updated": "2026-12-06T18:44Z",
   "waiting_on": [
-    {
-      "what": "License to Operate: all three reviews are in (abp pass, security-accountant pass, jml conditions); cl-3.maestro to sign",
-      "who": "cl-3.maestro",
-      "since": "2026-12-06T18:40Z"
-    },
     {
       "what": "Account C's posting ledger handed back from b.social",
       "who": "b.social, via cl-3.maestro",
@@ -41,6 +36,21 @@
       "what": "Where the SG/Send to Buffer case-study page lives (this site, the Buffer platform site, or the SG/Send site)",
       "who": "Dinis, in this session",
       "since": "2026-12-06T18:50Z"
+    },
+    {
+      "what": "Counsel review to join my licence round before any post",
+      "who": "cl-3.maestro",
+      "since": "2026-12-06T18:44Z"
+    },
+    {
+      "what": "Attach Site__Platform__Instagram for push: the session's permission check refused add_repo; Dinis to allow it",
+      "who": "Dinis",
+      "since": "2026-12-06T18:44Z"
+    },
+    {
+      "what": "Stats plan decisions: baseline read-metrics run, scheduled capture (a schedule only Dinis may set himself, as his exception to real-time mode), storage, YouTube API key, repost approvals",
+      "who": "Dinis",
+      "since": "2026-12-06T18:44Z"
     }
   ],
   "parent": "conductor.c (session_01Kw9UwD3L8zyf39bRYUrKqc), from 6 Dec ~18:36 UTC"

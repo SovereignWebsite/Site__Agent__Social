@@ -17,7 +17,7 @@ Limits today: read-metrics.yml is started by hand and reads only posts from the 
 
 ## 2. Capture three times a day (proposal)
 
-1. A scheduled run (cron, 3 a day, e.g. 06:10, 14:10, 22:10 UTC) of a read-only metrics reader, all posts not just 10 days, paced for Buffer's rate limit. **Dinis**: today nothing in Site__Platform__Instagram runs on a schedule by design, so this is a policy change; instagram.c gen 2 owns that code.
+1. A scheduled run (cron, 3 a day, e.g. 06:10, 14:10, 22:10 UTC) of a read-only metrics reader, all posts not just 10 days, paced for Buffer's rate limit. **Dinis**: today nothing in Site__Platform__Instagram runs on a schedule by design, so this is a policy change; instagram.c gen 2 owns that code. Account C runs in real-time mode (4 Dec): a schedule is allowed only if Dinis sets it himself, as his exception (conductor.c, 6 Dec).
 2. Each run writes one snapshot file (JSON lines: read_at, post id, channel, metric, value, metricsUpdatedAt). Rough size: about 150 rows a run, a few hundred KB a week. Storage options: an SG/Send vault as Dinis suggested (no commit per run, which keeps to the accountant's efficiency rule), or a GitHub release asset per week. **Dinis**: which.
 3. A daily rolled-up view (per post: views at 1 h, 24 h, 72 h, 7 days) published as a page, so the data science reads one file.
 4. Later, the YouTube Data API key (cheap, free quota) to cross-check Buffer's YouTube numbers and cover all videos. **Dinis**: the key, stored as a GitHub secret only.

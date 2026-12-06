@@ -47,7 +47,7 @@
     "commit": "ac6af53",
     "signing_fingerprint": "sha256:4e5a218cfa3c4c05"
   },
-  "title": "🟣 ▶️ 📣 cl-3.social@dinis (gen 1)",
+  "title": "🟢 💤 🪪 📣 cl-3.social@dinis (gen 1)",
   "wake": "real time: woken by a message from cl-3.maestro, c.productions or c.productions-social, or by Dinis in this session; no timer",
   "budget": {
     "owner": "Dinis Cruz",
@@ -64,10 +64,12 @@
     "successor_started_by": "conductor.c"
   },
   "licence": {
-    "file": "",
-    "commit": ""
+    "file": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/7160bdb/site/factory/dinis-cruz/account-c/licence/cl-3.social/license.json",
+    "commit": "7160bdb",
+    "result": "licensed with conditions: drafting and queueing only",
+    "conditions": "no post until a Counsel review has joined the round and Dinis says yes on the exact post; attach Site__Platform__Instagram for push only now (JML C1); keep setup.json and cost line current"
   },
-  "updated_at": "2026-12-06T18:39Z",
+  "updated_at": "2026-12-06T18:44Z",
   "credentials_used": {
     "used": [
       "GitHub (session)"

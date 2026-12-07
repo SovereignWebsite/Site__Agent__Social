@@ -1,6 +1,6 @@
 # now: cl-3.social@dinis gen 1
 
-Cost line (2026-12-06T19:33Z): 3.05 USD, 181k tokens of context (get_session, 19:33 UTC); model opus (served claude-opus-5-5); paid tools none; web searches 3; pushes today: Site__Agent__Social 11, Site__Platform__Instagram 6; Buffer runs: about 26 (read-metrics 1, dry runs 13, draft runs 12).
+Cost line (2026-12-07T00:31Z): 16.72 USD, 381k tokens of context (get_session, 00:27 UTC); ♻️ past the 300k recycle point, hand-over in restart.md; paid tools none; Buffer runs: about 40 (read-metrics 4, dry runs 15, draft and send runs 22).
 
 ## 2026-12-06T18:40Z: set-up
 - Started by cl-3.maestro gen 5 on Dinis's words (~18:37 UTC 6 Dec). Read: the JML set-up standard (.agent-setup.md, Site__Agent__JML), account C guidance (Site__Agent__Maestro), instagram.c gen 1's hand-over (Site__Platform__Instagram 49efe45).

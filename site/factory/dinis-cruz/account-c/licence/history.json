@@ -83,12 +83,21 @@
    "by": "cl-3.social@dinis",
    "repo": "SovereignWebsite/Site__Platform__Instagram",
    "commit": "bd4f058"
+  },
+  {
+   "at": "2026-12-07T00:15Z",
+   "event": "mandate grew: first posts",
+   "by": "Dinis Cruz, in cl-3.social's session",
+   "words": "Okay, schedule all the ones in for the buffer ones with all the Instagram ones, the repost ones, and also do this one and publish this one as it is on Instagram and the PDF on LinkedIn.",
+   "effect": "the Counsel-before-any-post condition cleared for these posts; licence carousel v0.1 published, 9 reposts scheduled",
+   "repo": "SovereignWebsite/Site__Platform__Instagram",
+   "commit": "6f7835f"
   }
  ],
  "mandate_now": {
   "grant": "push to Site__Agent__Social and Site__Platform__Instagram; start that repository's workflows (which hold the Buffer key); web search; the shared environment's other credentials exist but are not used",
   "mandate": "post cards and Buffer drafts for Instagram, LinkedIn, two YouTube channels; read stats; keep the ledger and pages",
-  "today": "drafting and queueing only",
+  "today": "publishing on Dinis's yes on the exact post (first posts 7 Dec 2026)",
   "grows_when": "a Counsel review joins and Dinis says yes to a post",
   "open": [
    "Counsel review",

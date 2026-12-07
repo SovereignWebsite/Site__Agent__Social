@@ -19,8 +19,8 @@
     "landed": "ac6af53"
   },
   "setup": "setup.json",
-  "state": "licensed (🟢 🪪), drafting and queueing only: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/7160bdb/site/factory/dinis-cruz/account-c/licence/cl-3.social/license.json",
-  "updated": "2026-12-06T19:35Z",
+  "state": "licensed (🟢 🪪); first posts published on Dinis's yes, 7 Dec 00:21 UTC",
+  "updated": "2026-12-07T00:31Z",
   "waiting_on": [
     {
       "what": "Account C's posting ledger handed back from b.social",
@@ -33,19 +33,14 @@
       "since": "2026-12-06T18:40Z"
     },
     {
-      "what": "Counsel review to join my licence round before any post",
-      "who": "cl-3.maestro",
-      "since": "2026-12-06T18:44Z"
-    },
-    {
-      "what": "Yes on the exact License to Operate drafts in Buffer (Instagram 6b15b81953f3e69d92e518ac, LinkedIn 6b15b81a0b3f568c37d4da6b)",
-      "who": "Dinis, in this session",
-      "since": "2026-12-06T19:32Z"
-    },
-    {
       "what": "Scheduled capture workflow under .github (keeper-session rule), YouTube API key, analytics agent, the 9-repost batch and deletions on 7 Dec, SG/Send links in the media index",
       "who": "Dinis",
       "since": "2026-12-06T19:32Z"
+    },
+    {
+      "what": "LinkedIn tag: Dinis @-mentions himself in a Buffer draft so I can read his URN",
+      "who": "Dinis",
+      "since": "2026-12-07T00:31Z"
     }
   ],
   "parent": "cl-3.conductor@dinis gen 6 (session_01Kw9UwED53tm429J4oMx2Bg), from 6 Dec ~19:35 UTC"

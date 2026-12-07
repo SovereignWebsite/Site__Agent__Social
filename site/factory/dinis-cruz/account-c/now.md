@@ -49,3 +49,11 @@ Cost line (2026-12-06T19:33Z): 3.05 USD, 181k tokens of context (get_session, 19
 ## 2026-12-06T23:58Z
 - Dinis (~19:45 UTC): no deletions; repost older posts oldest first, phased, never close to the last showing; "lets try it out". ig-post.mjs gains media_from (1a82c39). First 9 reposts (Instagram, 7 to 9 Dec at 08:30, 13:30, 19:30 UTC) and licence carousel v3 (CC BY badge, Sovereign Website.org, base link, PrompTugal.news line, on Dinis's word ~19:50 UTC) are Buffer DRAFTS, ids in each post.json. v2 licence drafts 6b15b81953f3e69d92e518ac and 6b15b81a0b3f568c37d4da6b are superseded: to delete in Buffer. Waiting: Counsel condition (maestro gen 6) and Dinis's yes on the exact drafts or a standing yes for the rotation.
 - 2026-12-07T00:14Z: maestro is now cl-3.maestro gen 10 (session_01Kw9UwDpAQaiCZd1nBPoy9i); it has put the licence carousel and the 9 reposts to Dinis (his clearance or a Counsel agent). Nothing published. Asked Dinis to confirm exactly what his "Yes, posts" covers; LinkedIn PDF and YouTube slideshow offered.
+
+## 2026-12-07T00:31Z: FIRST POSTS, on Dinis's yes
+- Dinis, in this session, 7 Dec ~00:15 UTC (verbatim excerpt): "Okay, schedule all the ones in for the buffer ones with all the Instagram ones, the repost ones, and also do this one and publish this one as it is on Instagram and the PDF on LinkedIn." Taken as his clearance of the open licence condition (Counsel before any post), recorded in each post.json.
+- PUBLISHED 00:21 UTC: License to Operate carousel v0.1 (version stamp added at his word). Instagram https://www.instagram.com/p/DgoIQC8FQ6U/ ; LinkedIn as PDF (ig-post linkedin_document, new) https://www.linkedin.com/feed/update/urn:li:ugcPost:7535498589762961408
+- SCHEDULED: 9 Instagram reposts, 7 to 9 Dec at 08:30, 13:30, 19:30 UTC (read back as scheduled).
+- Ledger 62 posts; snapshot 2026-12-07T0028Z (Site__Platform__Instagram e7450a4).
+- Superseded drafts to delete in Buffer: v2 6b15b81953f3e69d92e518ac, 6b15b81a0b3f568c37d4da6b; v3 6b15f548e73672f5f7d0f671, 6b15f548ae5ec0475a7a4f62.
+- Open: LinkedIn tag (Dinis to @-mention himself in a Buffer draft, I read the URN); Suno song (account B's lane, offered to route via the maestro); YouTube slideshow; scheduled capture; YouTube key; analytics agent.

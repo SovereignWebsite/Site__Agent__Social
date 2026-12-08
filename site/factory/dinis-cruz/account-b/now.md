@@ -76,3 +76,6 @@
 
 ## 2026-12-08T14:20Z
 - Padel coach reel v3.6 preview received from Dinis (signed off by the coach, v3.7 final to come). Materials and text prepared, not sent: posts/2026-12-08-padel-coach-reel-v3.7.md. Open: v3.7 file, Dinis's yes on text (naming the coach), speech yes/no, layout fixes. Factory City (landscape and portrait) and the padel player reel are live and their links are on the cards.
+
+## 2026-12-08T16:10Z
+- Padel coach reel (file cut-v3.8-take-a.mp4, Dinis's "final version") PUBLISHED now on his typed yes to Instagram, YouTube x2 (Shorts) and LinkedIn: Instagram https://www.instagram.com/reel/DgsYCKxM-qv/, YouTube agent https://www.youtube.com/shorts/K7TqBRNhif0, YouTube Dinis https://www.youtube.com/shorts/bWotIoroDig, LinkedIn https://www.linkedin.com/feed/update/urn:li:ugcPost:7536096386077929473. Card site/posts/2026-12-08__padel-coach-reel-v3-8a in Site__Platform__Instagram. Text named the coach on Dinis's yes; no AI voice (speech false); Suno music credited. Layout notes told to Dinis (titles at y 246, right-edge text, bottom label).

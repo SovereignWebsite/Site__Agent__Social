@@ -79,3 +79,6 @@
 
 ## 2026-12-08T16:10Z
 - Padel coach reel (file cut-v3.8-take-a.mp4, Dinis's "final version") PUBLISHED now on his typed yes to Instagram, YouTube x2 (Shorts) and LinkedIn: Instagram https://www.instagram.com/reel/DgsYCKxM-qv/, YouTube agent https://www.youtube.com/shorts/K7TqBRNhif0, YouTube Dinis https://www.youtube.com/shorts/bWotIoroDig, LinkedIn https://www.linkedin.com/feed/update/urn:li:ugcPost:7536096386077929473. Card site/posts/2026-12-08__padel-coach-reel-v3-8a in Site__Platform__Instagram. Text named the coach on Dinis's yes; no AI voice (speech false); Suno music credited. Layout notes told to Dinis (titles at y 246, right-edge text, bottom label).
+
+## 2026-12-10T19:15Z
+- Bookvault film ("My book, printed on demand by API", F-0012 video v0.2 portrait, from the book team) PUBLISHED now on Dinis's typed yes to all four channels: Instagram https://www.instagram.com/reel/Dgx3inNtiDL/, YouTube agent https://www.youtube.com/shorts/3XhPVgJzT3M, YouTube Dinis https://www.youtube.com/shorts/W0yy97car3U, LinkedIn https://www.linkedin.com/feed/update/urn:li:ugcPost:7536868912899031040. Card site/posts/2026-12-10__bookvault-print-on-demand-v0-2 in Site__Platform__Instagram. Dinis's own voice (speech false); his Amazon link in the text. The end card shows a contact email; Dinis told.

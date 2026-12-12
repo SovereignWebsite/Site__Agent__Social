@@ -57,3 +57,6 @@ Cost line (2026-12-07T00:31Z): 16.72 USD, 381k tokens of context (get_session, 0
 - Ledger 62 posts; snapshot 2026-12-07T0028Z (Site__Platform__Instagram e7450a4).
 - Superseded drafts to delete in Buffer: v2 6b15b81953f3e69d92e518ac, 6b15b81a0b3f568c37d4da6b; v3 6b15f548e73672f5f7d0f671, 6b15f548ae5ec0475a7a4f62.
 - Open: LinkedIn tag (Dinis to @-mention himself in a Buffer draft, I read the URN); Suno song (account B's lane, offered to route via the maestro); YouTube slideshow; scheduled capture; YouTube key; analytics agent.
+
+## 2026-12-12T14:13Z
+- Dinis sent "Three agents, one vault" (PrompTugal Studio, 86 s, 480x848, voiceover) to review and publish, with the pauses sped up and an intro added. Edited v1: 69 s, 720x1280, 30 fps, intro card 2.2 s, pauses about 0.45 s; sha256 4c9cebf32deb4298a323e21e79e1fa671ea9c1ded7ef110ea7820a952e5c597a (scratchpad only until it reaches a release). Blocked: this session cannot upload a binary to a GitHub release (proxy) and SG/Send transfers need an access token, so film-release.yml cannot get it. Asked Dinis: send the edited file through SG/Send (his hand-over), or give an SG/Send token as a credential. Caption drafted; voice (AI or not) to confirm.

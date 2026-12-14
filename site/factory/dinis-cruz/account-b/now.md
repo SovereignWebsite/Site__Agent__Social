@@ -92,3 +92,7 @@
 
 ## 2026-12-14T02:25Z
 - suno.b's song "The Agent Observatory" is ready (https://suno.com/song/b560f331-2568-44bc-8864-d7c987950746, 72.64 s, indie rock, female vocal, timings in Site__Platform__Suno site/lyrics/the-agent-observatory.timings.json). The video is pre-timed to its sections (config in actions/observatory-video-render.py header) and tested on stills. WAITING for the audio file: Suno downloads on that account need Dinis's word; suno.b has no SG/Send, so Dinis drops the file in my session. Then: render, show Dinis, post only on his typed yes.
+
+## 2026-12-14T02:25Z
+- Agent Observatory v2 (portrait, 72.64 s, suno.b's song The Agent Observatory) SCHEDULED in Buffer for 14 Dec 09:30Z (Instagram, YouTube x2 Shorts, LinkedIn) on Dinis's typed word; card site/posts/2026-12-14__agent-observatory-portrait in Site__Platform__Instagram, ids on it. A reminder is set for 09:50Z to read back the links. Text uses "448 agent labels" and gives no account count (his sentence said 8 accounts, the screenshots 7).
+- Repost experiment data captured before Dinis deletes the nine reposts (7 to 9 Dec): site/data/repost-experiment/ and snapshots/2026-12-14T0219Z.json in Site__Platform__Instagram (1c40b5e). Reposts 55 views, 0 reactions; originals 75 views, 10 reactions. The regular snapshots stopped after 7 Dec 00:28; read-metrics runs by hand only. Open: Dinis to say what "delete from the pipeline" means (the Instagram posts, the Buffer posts, the post folders, or all).

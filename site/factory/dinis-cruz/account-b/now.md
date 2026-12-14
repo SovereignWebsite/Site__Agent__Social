@@ -99,3 +99,6 @@
 
 ## 2026-12-14T09:55Z
 - Agent Observatory v2 PUBLISHED at 09:30Z as scheduled, all four channels sent with no errors: Instagram https://www.instagram.com/reel/Dg7IraVBeN0/, YouTube agent https://www.youtube.com/shorts/NofmoIniGYE, YouTube Dinis https://www.youtube.com/shorts/_Y8cxstpHOU, LinkedIn https://www.linkedin.com/feed/update/urn:li:ugcPost:7538173573316673537. Links recorded on the card. Open for Dinis: the YouTube "altered or synthetic content" switch on both videos.
+
+## 2026-12-14T21:30Z
+- MyKneeScore walkthrough (F-0041 rec-02 v1.0) fetched from vault 1xbx1xfl and checked (both cuts, hashes match the conductor's, 150 s, real voice). NOT released or sent: waiting for Dinis's own typed yes in my session, and the ElevenLabs Creator terms are unconfirmed. Plan and text: posts/2026-12-14-mykneescore-rec02-v1.0.md.

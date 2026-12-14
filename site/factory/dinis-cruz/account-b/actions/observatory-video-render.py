@@ -1,4 +1,4 @@
-# Agent Observatory screenshot video (b.social, 14 Dec 2026). python3 -I render2.py still <t> <out.png> | full <out.mp4>. Needs Pillow, numpy, ffmpeg, Inter fonts, screenshots 4.webp 8.webp 6.webp 7.webp 9.webp 5.png in ./shots/. OBS_CFG=<json> {"total":s,"audio":path,"scenes":[[start,dur] x 8]} re-times it to a song (scenes: title, galaxy, organisation, network, timeline, mission control, public data, end card).
+# Agent Observatory screenshot video (b.social, 14 Dec 2026), camera moves. python3 -I render.py still <t> <out.png> | full <out.mp4>. Needs Pillow, numpy, ffmpeg, Inter fonts, screenshots 4.webp 8.webp 6.webp 7.webp 9.webp 5.png in ./shots/. OBS_CFG=<json> {"total":s,"audio":path,"shout_local":s,"scenes":[[start,dur] x 8]} re-times it to a song (scenes: title, galaxy, organisation, network, timeline, mission control, public data, end card). Config used for suno.b song b560f331: total 72.64, scenes [[0,1.04],[1.04,8.59],[9.63,7.58],[17.21,8.46],[25.67,8.26],[33.93,8.72],[42.65,16.16],[58.81,13.83]], shout_local 7.46.
 import subprocess, sys, numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 IM='./shots/'
@@ -45,14 +45,14 @@ PATHS={
  '6.webp':[(0,)+FULL,(0.16,0.12,0.55,2.4),(0.40,0.42,0.50,2.0),(0.64,0.86,0.45,2.0),(0.86,)+FULL,(1,)+FULL],
  '7.webp':[(0,)+FULL,(0.16,0.5,0.28,2.0),(0.40,0.5,0.50,2.0),(0.64,0.40,0.80,2.2),(0.86,)+FULL,(1,)+FULL],
  '9.webp':[(0,)+FULL,(0.16,0.40,0.20,2.0),(0.42,0.30,0.62,2.0),(0.66,0.85,0.55,2.4),(0.86,)+FULL,(1,)+FULL],
- '5.png':[(0,)+FULL,(0.25,0.5,0.34,1.5),(0.55,0.5,0.66,1.6),(0.85,)+FULL,(1,)+FULL],
+ '5.png':[(0,)+FULL,(0.30,0.5,0.40,1.12),(0.70,0.5,0.62,1.12),(1,)+FULL],
 }
 class Scene:
-    def __init__(s,start,dur,shot=None,head=None,big=None,kind='shot',wd=1000):
+    def __init__(s,start,dur,shot=None,head=None,big=None,kind='shot',wd=1000,big2=None,sw=0.5):
         s.start,s.dur,s.kind=start,dur,kind; s.wd=wd
         if kind=='shot':
             im=Image.open(IM+shot).convert('RGB'); w=wd; h=int(im.size[1]*w/im.size[0]); s.shot=im.resize((w,h),Image.LANCZOS) if w<im.size[0] else im
-            s.src=im; s.name=shot; s.sh=h; s.text=text_layer(head,big)
+            s.src=im; s.name=shot; s.sh=h; s.text=text_layer(head,big); s.text2=text_layer(head,big2) if big2 else None; s.sw=sw
     def frame(s,t):
         f=BGI.copy().convert('RGBA'); p=t/s.dur
         if s.kind=='shot':
@@ -61,7 +61,7 @@ class Scene:
             im=s.src.resize((s.wd,s.sh),Image.BICUBIC,box=(x0,y0,x0+vw,y0+vh))
             im=rounded(im,26); ring=Image.new('RGBA',(s.wd+16,s.sh+16),(0,0,0,0)); ImageDraw.Draw(ring).rounded_rectangle((0,0,s.wd+15,s.sh+15),radius=32,fill=TEAL+(70,))
             top=520; x0=(W-s.wd)//2; f.alpha_composite(ring,(x0-8,top-8)); f.alpha_composite(im,(x0,top))
-            f.alpha_composite(s.text)
+            f.alpha_composite(s.text2 if (s.text2 is not None and p>=s.sw) else s.text)
         elif s.kind=='title':
             d=ImageDraw.Draw(f); a=1
             L=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(L)
@@ -75,25 +75,27 @@ class Scene:
             d.text((W//2,880),'Take a look yourself',font=font(FM,42),fill=SOFT+(255,),anchor='mm')
             d.rounded_rectangle((50,930,1030,1050),radius=26,fill=(18,28,58,235),outline=TEAL+(255,),width=3)
             d.text((W//2,990),'maestro.agent.sovereignweb.site/observatory',font=font(FB,36),fill=TEAL+(255,),anchor='mm')
-            fs=font(FM,30); y=1170
-            for ln in ['Made by AI agents, approved by people.','Music: “Factory City (Black Hat rock)”,','made with Suno (AI-generated). Voice made by AI.']:
+            if SHOUT is not None and t>=SHOUT: d.text((W//2,1100),'All of it in the open!',font=font(FB,60),fill=INK+(255,),anchor='mm')
+            fs=font(FM,30); y=1250
+            for ln in ['Made by AI agents, approved by people.','Music: “The Agent Observatory”, words by suno.b,','made with Suno (AI-generated). Voice made by AI.']:
                 d.text((W//2,y),ln,font=fs,fill=SOFT+(255,),anchor='mm'); y+=44
             L.putalpha(L.getchannel('A').point(lambda v:int(v*a))); f.alpha_composite(L)
         return np.asarray(f.convert('RGB'))
 import json,os
 CFG=json.load(open(os.environ['OBS_CFG'])) if os.environ.get('OBS_CFG') else None
+SHOUT=None
 S=[Scene(0,4.5,kind='title'),
  Scene(4.5,10.5,'4.webp','Galaxy: every agent label, grouped by account',('448','agent labels','19,197 records across 7 accounts, as the page counts them')),
  Scene(15.0,10.0,'8.webp','Organisation: who each agent is, by cell',('448','labels in the directory','Declared in agent.json, cell.json and site/keys')),
  Scene(25.0,10.0,'6.webp','Network: repositories and the agents in them',('33','repositories','with 202 peers (agents) working across them')),
  Scene(35.0,10.0,'7.webp','Timeline: agents appearing over 14 days',('448','distinct agents','Each agent enters at its first recorded event')),
  Scene(45.0,10.0,'9.webp','Mission Control: every commit as it happens',('19,197','commits','with the Agent: trailer, across 270 repositories')),
- Scene(55.0,6.0,'5.png','Public data only',('282','public repositories','Read from public GitHub only: no session identifiers, keys or message bodies'),wd=860),
+ Scene(55.0,6.0,'5.png','Public data only',('282','public repositories','Read from public GitHub only: no session identifiers, keys or message bodies'),wd=860,big2=('ABP','Agent Behaviour Policies','Some agents also run with the new Licence to Operate'),sw=0.504),
  Scene(61.0,5.8,kind='end')]
 TOTAL=66.8; X=0.4
 AUDIO='./music.mp4'
 if CFG:
-    TOTAL=CFG['total']; AUDIO=CFG['audio']
+    TOTAL=CFG['total']; AUDIO=CFG['audio']; SHOUT=CFG.get('shout_local')
     for sc,(st,du) in zip(S,CFG['scenes']): sc.start,sc.dur=st,du
 def sc_at(t):
     for i,s in enumerate(S):

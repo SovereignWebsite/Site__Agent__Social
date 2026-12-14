@@ -102,3 +102,6 @@
 
 ## 2026-12-14T21:30Z
 - MyKneeScore walkthrough (F-0041 rec-02 v1.0) fetched from vault 1xbx1xfl and checked (both cuts, hashes match the conductor's, 150 s, real voice). NOT released or sent: waiting for Dinis's own typed yes in my session, and the ElevenLabs Creator terms are unconfirmed. Plan and text: posts/2026-12-14-mykneescore-rec02-v1.0.md.
+
+## 2026-12-14T22:50Z
+- Second F-0041 video relayed for publishing: rec-03 v0.3 "Answering a simple AWS question" (91.0 s, landscape and portrait, vault 1xbx1xfl recordings/rec-03/; handover note in Site__Agent__Studio site/factory/dinis-cruz/cl-2/video-editor/1/handover-social.md). Relayed words only (Dinis in video-editor-1's session ~22:40 UTC: "These are great, can you hand them over to the social agent for publishing?"): NOT his word to me, so nothing fetched for release or sent. Frames carry a "rec-03 v0.3 · 2026-12-14 · draft" stamp (a re-render without it is a small job for the editor via the conductor). AWS account name redaction checked by two agents. Waiting with the MyKneeScore video (rec-02) for Dinis's typed yes, channels and times.

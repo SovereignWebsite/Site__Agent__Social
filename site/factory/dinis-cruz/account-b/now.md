@@ -137,3 +137,7 @@
 
 ## 2026-12-15T03:00Z
 - rec-04 post brief received (SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos dev 96179f8). Landscape card 2026-12-15__how-mykneescore-made-landscape SENT into Buffer for 12:00Z (YouTube x2, LinkedIn); the text says Voice made by AI (ElevenLabs "Jamie"), music made locally, newsroom.sgit.ai links checked (200). Portrait card NOT yet written or sent: waiting for the video agent's eye-check of the "agent@" OCR hit in rec-04-v1.0-portrait.mp4 (sha256 800ea5c839a1abb9...). Needs release, card (Instagram + YouTube Shorts x2), dry run and send before 12:00Z, ideally by 11:30Z. Text for the card is saved in the scratchpad rec04_body.json (rebuild from the landscape card if lost; Short title must be shorter than the 99-character landscape title).
+
+## 2026-12-15T03:15Z
+- rec-04 portrait cleared by cl-2.services.video (every "@" OCR hit checked by eye: graph labels, a bar chart, credits; no address). Portrait released (run 49446335002) and card 2026-12-15__how-mykneescore-made-portrait SENT into Buffer: Instagram + YouTube Shorts x2, 12:00Z. rec-04 is now fully scheduled (six posts, 12:00Z). Reminder 12:20Z to read back.
+- Day plan (UK = UTC): 09:30 rec-03 six posts (read-back 09:50); 11:00 SAGRES six posts (read-back 11:20); 12:00 rec-04 six posts (read-back 12:20); 13:00 rec-05 waits for editor-3's final v1.0 (need it by 12:30; Dinis: final only, no fallback).

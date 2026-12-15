@@ -118,3 +118,7 @@
 
 ## 2026-12-15T02:00Z
 - Fourth relayed request: F-0042 SAGRES (ChatGPT-made film, curator re-cut), slot 11:00 UTC today. Fetched and checked (hashes match); materials in posts/2026-12-15-sagres-f0042-v1.0.md. NOT released or scheduled: needs Dinis's typed yes, channels, and cl-2.services.video's clean check. Today's possible slots: 09:30 UTC rec-03 (scheduled), 11:00 UTC SAGRES, 12:00 UTC rec-04.
+
+## 2026-12-15T02:05Z
+- Fifth relayed item: F-0041 rec-05 "Yes, you can copy it" (landscape and portrait), slot 13:00 UTC (Dinis in cl-2.services.video's session ~01:49 UTC: "say the yes we can to go at 1 p.m."; and in editor-3's session ~01:50 UTC: "the portrait is also spot on, can you ask social to publish them"). v1.0 (stamp removed) not yet in the vault 1xbx1xfl; fallback v0.1 landscape and v0.2 portrait (commit 4c544f7eb3e8) if the video agent confirms. rec-04: landscape v1.0 checked clean, portrait check running.
+- Today's slots (UTC), ALL except the first waiting on Dinis's typed yes in my session: 09:30 rec-03 (scheduled), 11:00 SAGRES (F-0042; clean OCR check required first), 12:00 rec-04, 13:00 rec-05. I need files 30 min before each slot. Channels by his rule: YouTube both channels (landscape regular, portrait Short), LinkedIn landscape, Instagram portrait.

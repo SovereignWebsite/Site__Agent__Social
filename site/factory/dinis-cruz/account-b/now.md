@@ -134,3 +134,6 @@
 ## 2026-12-15T02:45Z
 - SAGRES (F-0042 v1.0): cl-2.services.video reported both cuts CLEAN at 02:11Z (760 frames each, 0 hits). SENT into Buffer on Dinis's yes: scheduled 15 Dec 11:00Z on YouTube x2 (landscape regular, portrait Short), LinkedIn (landscape), Instagram (portrait). Ids on cards 2026-12-15__sagres-f0042-landscape and -portrait. Reminder at 11:20Z to read back and send links to Dinis and the conductor.
 - rec-04 portrait still waits for the video agent's eye-check of an "agent@" OCR hit; rec-05 waits for the final v1.0.
+
+## 2026-12-15T03:00Z
+- rec-04 post brief received (SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos dev 96179f8). Landscape card 2026-12-15__how-mykneescore-made-landscape SENT into Buffer for 12:00Z (YouTube x2, LinkedIn); the text says Voice made by AI (ElevenLabs "Jamie"), music made locally, newsroom.sgit.ai links checked (200). Portrait card NOT yet written or sent: waiting for the video agent's eye-check of the "agent@" OCR hit in rec-04-v1.0-portrait.mp4 (sha256 800ea5c839a1abb9...). Needs release, card (Instagram + YouTube Shorts x2), dry run and send before 12:00Z, ideally by 11:30Z. Text for the card is saved in the scratchpad rec04_body.json (rebuild from the landscape card if lost; Short title must be shorter than the 99-character landscape title).

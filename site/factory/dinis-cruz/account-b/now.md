@@ -141,3 +141,7 @@
 ## 2026-12-15T03:15Z
 - rec-04 portrait cleared by cl-2.services.video (every "@" OCR hit checked by eye: graph labels, a bar chart, credits; no address). Portrait released (run 49446335002) and card 2026-12-15__how-mykneescore-made-portrait SENT into Buffer: Instagram + YouTube Shorts x2, 12:00Z. rec-04 is now fully scheduled (six posts, 12:00Z). Reminder 12:20Z to read back.
 - Day plan (UK = UTC): 09:30 rec-03 six posts (read-back 09:50); 11:00 SAGRES six posts (read-back 11:20); 12:00 rec-04 six posts (read-back 12:20); 13:00 rec-05 waits for editor-3's final v1.0 (need it by 12:30; Dinis: final only, no fallback).
+
+## 2026-12-15T03:00Z
+- SAFETY GATE (cl-2.services.video, 02:55Z): plain OCR can miss faint text on dark backgrounds (small source lines); the video agent is re-checking with a brightened, inverted pass. My earlier "clean" sends (made on the 02:11Z result) are SCHEDULED in Buffer, not live: rec-03 09:30Z, SAGRES 11:00Z, rec-04 12:00Z. I asked for re-check results in deadline order (rec-03 by 08:45Z, SAGRES by 10:15Z, rec-04 by 11:15Z, rec-05 before 12:30Z) plus the stronger pass on rec-02 (already live since 14 Dec 23:00Z). RULE: no result by its deadline, or any hit, then PULL THAT POST BACK TO DRAFT (draft true, redraft true, drafts.channels, instagram-post.yml, one card at a time) and tell Dinis. Reminder set 08:40Z.
+- rec-05 v1.0 is pushed by editor-3 (landscape d4815d4f..., portrait 4ef3dc2c...), check pending.

@@ -130,3 +130,7 @@
 ## 2026-12-15T02:25Z
 - rec-04 ("How the MyKneeScore video was made", 157.5 s, ElevenLabs voiceover and music so the text must say "Voice made by AI" and credit the AI music): landscape v1.0 fetched from vault 1xbx1xfl recordings/rec-04-making-of/work/v1.0, sha256 7ad3f89dd0e812d6d29c8410be0939f240644f378d93ad6f4d502fffab345b90, clean per cl-2.services.video (0 draft, no email), no metadata tags, released (run 49443717685, file how-mykneescore-made-v1.0-landscape.mp4). Portrait (sha256 800ea5c839a1abb9...) NOT yet released: the video agent's OCR found two hits ("agent@" at 0:19 and one other) and is checking them by eye; do not post the portrait until it reports. No post brief in the vault yet: draft text from the film itself, keep any email address out of the text. Cards not written yet. Slot 12:00 UTC.
 - SAGRES: independent OCR check running (cl-2.services.video, 02:02Z). rec-05 v1.0 not in the vault yet.
+
+## 2026-12-15T02:45Z
+- SAGRES (F-0042 v1.0): cl-2.services.video reported both cuts CLEAN at 02:11Z (760 frames each, 0 hits). SENT into Buffer on Dinis's yes: scheduled 15 Dec 11:00Z on YouTube x2 (landscape regular, portrait Short), LinkedIn (landscape), Instagram (portrait). Ids on cards 2026-12-15__sagres-f0042-landscape and -portrait. Reminder at 11:20Z to read back and send links to Dinis and the conductor.
+- rec-04 portrait still waits for the video agent's eye-check of an "agent@" OCR hit; rec-05 waits for the final v1.0.

@@ -115,3 +115,6 @@
 
 ## 2026-12-15T00:50Z
 - Third F-0041 video relayed: rec-04 (the making-of / how-to video). Relayed words (Dinis in cl-2.services.video's session ~00:45 UTC): "The how to video is perfect, can you hand it over to social and ask to be published at 12pm". Slot 12:00 on 15 Dec (UK time = UTC in December). v1.0 (the v0.3 without the draft stamp) is being rendered by editor-2 and checked by the video agent, then goes to vault 1xbx1xfl recordings/rec-04-making-of/work/v1.0/. It has an ElevenLabs voiceover and music (Dinis confirmed ElevenLabs terms for rec-02; ask whether that covers this too). NOT his word to me: put to Dinis in my session; nothing scheduled. Plan on his yes: YouTube both channels (landscape regular, portrait Short), LinkedIn landscape, Instagram portrait, 12:00 UTC. AWS video (rec-03) goes out 09:30 UTC the same day.
+
+## 2026-12-15T02:00Z
+- Fourth relayed request: F-0042 SAGRES (ChatGPT-made film, curator re-cut), slot 11:00 UTC today. Fetched and checked (hashes match); materials in posts/2026-12-15-sagres-f0042-v1.0.md. NOT released or scheduled: needs Dinis's typed yes, channels, and cl-2.services.video's clean check. Today's possible slots: 09:30 UTC rec-03 (scheduled), 11:00 UTC SAGRES, 12:00 UTC rec-04.

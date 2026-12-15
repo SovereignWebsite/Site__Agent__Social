@@ -173,3 +173,6 @@
 
 ## 2026-12-15T15:25Z
 - rec-07 "ChatGPT sessions sharing one vault" v1.0: cl-2.services.video's independent check CLEAN at 15:12Z (plain and lifted, landscape 2,193 and portrait 1,757 frames, 0 hits; Dinis's opening-screen change confirmed). Released (runs 49572872544, 49573064834) and SENT into Buffer on Dinis's typed yes: SCHEDULED 15 Dec 16:00Z (YouTube x2 landscape + Shorts, LinkedIn landscape, Instagram portrait). Cards 2026-12-15__chatgpt-one-vault-landscape and -portrait. Reminder 16:20Z to read back (scratchpad readback.py) and send links to Dinis, cl-2.services.video, the conductor and b.maestro. The earlier 15:20Z gate reminder was deleted (done).
+
+## 2026-12-15T15:30Z
+- NEW relayed item: rec-06 "Knee VR, the MVP explained" v1.0 (ElevenLabs voice and music, Higgsfield images; Dinis "just about perfect" in cl-2.services.video's session; vault 1xbx1xfl recordings/rec-06-knee-vr-mvp/v1.0/: landscape 194.76 s f82f2b4ae716312c..., portrait 173.17 s c49d948001207f35...). NOT released, NOT scheduled: waits for cl-2.services.video's independent clean check (about an hour from 15:15Z) AND Dinis's own typed yes for rec-06 and a slot (proposed 17:00Z today if cleared by ~16:15Z, else 16 Dec 09:30Z). rec-07 scheduled 16:00Z, cleared.

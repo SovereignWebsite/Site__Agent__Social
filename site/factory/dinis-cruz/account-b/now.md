@@ -208,3 +208,9 @@ Also today: rec-10 cards prepared (09:30 UK proposed), waiting for the typed yes
 ## 2026-12-17T12:00Z: five films scheduled in Buffer (30 posts)
 
 On Dinis typed "Yes" and "times ok" (his words on every card): rec-10 Health check 12:30, rec-13 A thousand versions of a song 14:00, rec-12 It was not AI that took the musicians money 15:30, rec-11 Five predictions on a Wardley map 17:00, rec-09 From capital to talent 18:30, UK. Each: landscape to YouTube both channels and LinkedIn, portrait to YouTube Shorts both channels and Instagram. rec-11 landscape 3:29 is YouTube long-form only. Cards 2026-12-17__health-check-*, thousand-versions-*, not-ai-musicians-*, wardley-predictions-*, capital-talent-*. TODO: after each slot, run read-metrics, record live links with scratchpad/readback.py, send links to cl-2.services.video and the conductor; if a check is late or finds anything, pull the post back to draft.
+
+## 2026-12-17T15:55Z: rec-14 scheduled; newsroom request
+
+rec-14 Os Baleeiros do Pico (portrait only): Dinis typed "yes, post rec-14 as shown at 20:00". Scheduled 20:00 UK on Instagram, YouTube Shorts both channels and LinkedIn (portrait, as no landscape exists). Card 2026-12-17__baleeiros-pico-portrait. TODO after 20:00: read back links, send to cl-2.services.video and conductor.
+
+Dinis asked (typed): is there a web page listing all published videos and where; and for newsroom.sgit.ai to write an article about it and look at places to add each video to the articles we wrote about them. Answer: only the machine ledger site/data/ledger.json and the reels feed, no human page yet. Request relayed to the conductor to route to the newsroom keeper. Rebuild the ledger after the next read-metrics: node tools/build-ledger.mjs <metrics.json>. Offered Dinis a /videos/ page on instagram.platform.sovereignweb.site (waiting for his yes).

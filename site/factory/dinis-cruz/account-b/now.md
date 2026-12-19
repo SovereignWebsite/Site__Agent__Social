@@ -226,3 +226,7 @@ Dinis agreed (typed: "Yes agree with that schedule") a light stats schedule: .gi
 rec-15 Five identities for media provenance: sent 18 Dec 19:29-19:31 UTC after a 2.5 h hold by the 429 limit; all six links read back (cards 2026-12-18__provenance-identities-*).
 rec-14 Os Baleeiros do Pico: Instagram and both YouTube Shorts live; LinkedIn failed at Buffer on 17 Dec (LinkedIn limit), re-sent LinkedIn only 19 Dec 00:38 UTC (post 6b25d1f56bf2cf66f5e42ac6); TODO read back its link after the 06:17 UTC run.
 TODO: the newsroom keeper session (b.maestro); a videos page on instagram.platform.sovereignweb.site only if Dinis says yes.
+
+## 2026-12-19T01:00Z: videos page live
+
+On Dinis typed "Yes it can go there for now, and ok, please build it": https://instagram.platform.sovereignweb.site/videos/ is live (66 films, each with YouTube agent and Dinis channels, LinkedIn, Instagram links). Built by tools/build-videos.mjs in Site__Platform__Instagram from the post records only (no Buffer call). ROUTINE: after each read-back that records links on the cards, run node tools/build-videos.mjs, bash tools/check.sh, commit (trailers in one block) and push. rec-14 LinkedIn shows "sent, link to come" until the 06:17 UTC read is recorded. Dinis said "for now": the page may move.

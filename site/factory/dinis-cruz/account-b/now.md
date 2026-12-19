@@ -219,3 +219,10 @@ Dinis asked (typed): is there a web page listing all published videos and where;
 
 rec-15 Five identities for media provenance: files released, cards 2026-12-18__provenance-identities-landscape and -portrait approved on Dinis typed go (publish now, not scheduled), NOT sent. Every dry run since 17:02 UTC returns Buffer API 429 (plan limit; no reset time given). Cause: my full read-metrics runs (300+ posts, paced) used the quota; a second one at 16:10 UTC made it worse. Cancelled. Retried 11 times, 7 min apart, all 429, nothing sent, nothing part-sent. Next: retry dry-run hourly; ask Dinis before buying Buffer API credits. LESSON: do not run the full read-metrics (60 days) near a post; ONLY_DAYS is not a workflow input, so add one (a tool change for instagram.c) or read links from the YouTube API; keep reads to one per few hours.
 rec-14: agent-channel Short confirmed live (https://www.youtube.com/shorts/6Aplvb0Cd8Y); the other three links still to read back.
+
+## 2026-12-19T00:55Z: daily stats agreed; rec-15 and rec-14 live
+
+Dinis agreed (typed: "Yes agree with that schedule") a light stats schedule: .github/workflows/read-metrics.yml (Site__Platform__Instagram, dev, default branch) now runs daily at 06:17 UTC and reads only the last 7 days (input days, default 7); a full 60-day read only by hand, once a week at most, never near a post. Reason: Buffer API plan is 12,000 calls per 30 days (1,800 per 24 h, 450 per 15 min), a full read costs about 310; Dinis bought 5,000 credits on 18 Dec. The scheduled run only logs; I record links on cards with scratchpad/readback.py after it.
+rec-15 Five identities for media provenance: sent 18 Dec 19:29-19:31 UTC after a 2.5 h hold by the 429 limit; all six links read back (cards 2026-12-18__provenance-identities-*).
+rec-14 Os Baleeiros do Pico: Instagram and both YouTube Shorts live; LinkedIn failed at Buffer on 17 Dec (LinkedIn limit), re-sent LinkedIn only 19 Dec 00:38 UTC (post 6b25d1f56bf2cf66f5e42ac6); TODO read back its link after the 06:17 UTC run.
+TODO: the newsroom keeper session (b.maestro); a videos page on instagram.platform.sovereignweb.site only if Dinis says yes.

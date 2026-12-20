@@ -234,3 +234,7 @@ On Dinis typed "Yes it can go there for now, and ok, please build it": https://i
 ## 2026-12-20T02:00Z: standing go for the wellness series
 
 Dinis typed in my session (20 Dec): "Okay, so I have approved all of them. Once you got the last versions, can you publish them tomorrow? Instead of doing the typical thing of like 9 o clock, then maybe 11. So maybe do it in space of 2 hours. But I have approved the 4 or 5 ones that we had in wellness. So please publish them once you receive them." Reading: the wellness/health series (rec-19, rec-20, rec-21 and the others he approved) go out on Mon 21 Dec UK, two hours apart, as each cleared final reaches me. Plan: 10:00, 12:00, 14:00, 16:00, 18:00 UK in arrival order, all four channels (Instagram is reconnected). Each: video agent clean check first, text drafted from its brief, shown to Dinis in my report, no Instagram-less posts. Instagram reconnected 20 Dec 01:00 UK (rec-16, 17, 18 Reels live). I asked cl-2.services.video which rec numbers make up the 4 or 5.
+
+## 2026-12-20T02:10Z: wellness series goes out TODAY (Sun 20 Dec)
+
+Dinis answered "Today, sun day" (typed in my session). So rec-19 10:00, rec-20 12:00, rec-22 14:00, rec-23 16:00 UK, two hours apart, in the order cl-2.services.video clears them (rec-21 supplements not made yet, later if cleared). All four channels. Reminder set for 08:30 UTC. Supersedes the Monday plan in the entry above.

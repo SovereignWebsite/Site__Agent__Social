@@ -238,3 +238,7 @@ Dinis typed in my session (20 Dec): "Okay, so I have approved all of them. Once 
 ## 2026-12-20T02:10Z: wellness series goes out TODAY (Sun 20 Dec)
 
 Dinis answered "Today, sun day" (typed in my session). So rec-19 10:00, rec-20 12:00, rec-22 14:00, rec-23 16:00 UK, two hours apart, in the order cl-2.services.video clears them (rec-21 supplements not made yet, later if cleared). All four channels. Reminder set for 08:30 UTC. Supersedes the Monday plan in the entry above.
+
+## 2026-12-22T01:40Z: second batch, four films today
+
+Dinis typed "Yes agree" (22 Dec, my session) to my proposed schedule UK today, two hours apart: 10:00 rec-23 Shoulder (wellness series, already covered by his 20 Dec standing go), 12:00 rec-26 Give Claude its own account, 14:00 rec-27 How far can your Claude reach?, 16:00 rec-30 One chat is one desk (rec-26 before rec-27, the articles build in that order). Each only after cl-2.services.video clean check; late films take the next free slot, 2 h after the previous. All four channels. Stats: ONE light read (-f days=7) after each slot, never a full read; the scheduled 06:17 UTC run has not fired on 19, 20, 21 Dec (check the runs list).
